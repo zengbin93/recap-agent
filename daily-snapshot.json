@@ -1,73 +1,73 @@
 {
   "task": "daily",
   "title": "全球市场日报",
-  "generated_at": "2026-12-16T20:13:30+00:00",
+  "generated_at": "2026-12-17T17:26:17+00:00",
   "period": {
     "task": "daily",
-    "start_date": "20261216",
-    "end_date": "20261216"
+    "start_date": "20261217",
+    "end_date": "20261217"
   },
   "summary": {
-    "trend": "偏弱",
-    "positive_rows": 1513,
-    "negative_rows": 3944,
-    "flat_rows": 119,
-    "stock_count": 5576,
+    "trend": "偏强",
+    "positive_rows": 2726,
+    "negative_rows": 2615,
+    "flat_rows": 236,
+    "stock_count": 5577,
     "breadth_basis": "a_share_daily",
-    "total_rows": 17029
+    "total_rows": 16687
   },
   "top_gainers": [
     {
       "dataset": "a_share_daily",
-      "label": "920023.BJ",
-      "pct_change": 27.91
+      "label": "920876.BJ",
+      "pct_change": 30.0
     },
     {
       "dataset": "a_share_daily",
-      "label": "300152.SZ",
-      "pct_change": 20.51
-    },
-    {
-      "dataset": "a_share_daily",
-      "label": "300508.SZ",
-      "pct_change": 20.0
-    },
-    {
-      "dataset": "a_share_daily",
-      "label": "301391.SZ",
-      "pct_change": 19.99
+      "label": "301602.SZ",
+      "pct_change": 20.02
     },
     {
       "dataset": "a_share_daily",
       "label": "300608.SZ",
-      "pct_change": 19.98
+      "pct_change": 20.0
+    },
+    {
+      "dataset": "a_share_daily",
+      "label": "300638.SZ",
+      "pct_change": 19.99
+    },
+    {
+      "dataset": "a_share_daily",
+      "label": "301210.SZ",
+      "pct_change": 19.99
     }
   ],
   "top_losers": [
     {
       "dataset": "a_share_daily",
-      "label": "688130.SH",
-      "pct_change": -20.04
+      "label": "300068.SZ",
+      "pct_change": -20.11
     },
     {
       "dataset": "a_share_daily",
-      "label": "300027.SZ",
-      "pct_change": -16.67
+      "label": "688130.SH",
+      "pct_change": -20.02
+    },
+    {
+      "dataset": "a_share_daily",
+      "label": "300044.SZ",
+      "pct_change": -14.41
     },
     {
       "dataset": "a_share_daily",
       "label": "300949.SZ",
-      "pct_change": -16.52
+      "pct_change": -12.78
     },
     {
       "dataset": "a_share_daily",
-      "label": "688793.SH",
-      "pct_change": -10.59
-    },
-    {
-      "dataset": "a_share_daily",
-      "label": "300559.SZ",
-      "pct_change": -10.31
+      "label": "300152.SZ",
+      "pct_change": -10.64
     }
   ],
   "datasets": {
@@ -76,7 +76,7 @@
       "label": "主要指数",
       "source": "tushare",
       "warning": null,
-      "raw_rows": 9451
+      "raw_rows": 9455
     },
     "hot_sectors": {
       "rows": 90,
@@ -86,25 +86,25 @@
       "raw_rows": 90
     },
     "a_share_daily": {
-      "rows": 5576,
+      "rows": 5577,
       "label": "A股日行情",
       "source": "cache",
       "warning": null,
-      "raw_rows": 5576
+      "raw_rows": 5577
     },
     "fund_basics": {
-      "rows": 3065,
+      "rows": 3066,
       "label": "fund_basics",
       "source": "tushare",
       "warning": null,
-      "raw_rows": 3065
+      "raw_rows": 3066
     },
     "fund_dailies": {
-      "rows": 2199,
+      "rows": 2191,
       "label": "fund_dailies",
       "source": "tushare",
       "warning": null,
-      "raw_rows": 2199
+      "raw_rows": 2191
     },
     "individual_moneyflow": {
       "rows": 5582,
@@ -120,26 +120,19 @@
       "warning": null,
       "raw_rows": 96
     },
-    "members_881271.TI": {
-      "rows": 129,
-      "label": "members_881271.TI",
+    "members_881169.TI": {
+      "rows": 14,
+      "label": "members_881169.TI",
       "source": null,
       "warning": null,
-      "raw_rows": 129
+      "raw_rows": 14
     },
-    "members_881121.TI": {
-      "rows": 191,
-      "label": "members_881121.TI",
+    "members_881270.TI": {
+      "rows": 63,
+      "label": "members_881270.TI",
       "source": null,
       "warning": null,
-      "raw_rows": 191
-    },
-    "members_881129.TI": {
-      "rows": 93,
-      "label": "members_881129.TI",
-      "source": null,
-      "warning": null,
-      "raw_rows": 93
+      "raw_rows": 63
     }
   }
 }

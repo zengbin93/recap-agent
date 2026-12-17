@@ -8,7 +8,7 @@
       "template": "blue",
       "title": {
         "tag": "plain_text",
-        "content": "📊 成交活跃板块复盘 · 20260917"
+        "content": "📊 成交活跃板块复盘 · 20261217"
       }
     },
     "elements": [
@@ -19,7 +19,7 @@
             "is_short": true,
             "text": {
               "tag": "lark_md",
-              "content": "📅 **交易日**\n20260917"
+              "content": "📅 **交易日**\n20261217"
             }
           },
           {
@@ -40,14 +40,14 @@
             "is_short": true,
             "text": {
               "tag": "lark_md",
-              "content": "🧩 **候选板块**\n146 个"
+              "content": "🧩 **候选板块**\n163 个"
             }
           },
           {
             "is_short": true,
             "text": {
               "tag": "lark_md",
-              "content": "🔥 **去重主题**\n92 个（展示前 10）"
+              "content": "🔥 **去重主题**\n95 个（展示前 10）"
             }
           }
         ]
@@ -69,7 +69,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**1. 共封装光学(CPO)** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 41/212 · 覆盖 19.3%</font>\n<font color='grey'>榜内成交</font> 2684.6 亿（47.4%） · 较前4日均值 -1.0\n<font color='grey'>代表</font> 中际旭创 · 亨通光电 · 新易盛\n<font color='grey'>已合并</font> 计算机通信和其他电子设备制造业指数 · 芯片概念"
+                  "content": "**1. 共封装光学(CPO)** <font color='red'>【主力流入】</font>　<font color='grey'>概念 · 命中 32/242 · 覆盖 13.2%</font>\n<font color='grey'>榜内成交</font> 1511.64 亿（39.6%） · 较前4日均值 +4.5\n<font color='grey'>代表</font> 中际旭创 · 新易盛 · 东山精密\n<font color='grey'>已合并</font> 5G"
                 }
               }
             ]
@@ -84,7 +84,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 0.63%</font>\n5日 <font color='red'>▲ 3.96%</font>"
+                  "content": "今日 <font color='red'>▲ 0.84%</font>\n5日 <font color='red'>▲ 0.85%</font>"
                 }
               }
             ]
@@ -105,7 +105,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**2. 光纤概念** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 21/112 · 覆盖 18.8%</font>\n<font color='grey'>榜内成交</font> 1566.77 亿（27.6%） · 较前4日均值 -2.0\n<font color='grey'>代表</font> 亨通光电 · 京东方A · 天孚通信"
+                  "content": "**2. 芯片概念** <font color='red'>【主力流入】</font>　<font color='grey'>概念 · 命中 54/948 · 覆盖 5.7%</font>\n<font color='grey'>榜内成交</font> 2348.76 亿（61.5%） · 较前4日均值 -5.8\n<font color='grey'>代表</font> 中际旭创 · 新易盛 · 东山精密\n<font color='grey'>已合并</font> 计算机、通信和其他电子设备制造业指数 · 计算机通信和其他电子设备制造业指数"
                 }
               }
             ]
@@ -120,7 +120,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 0.53%</font>\n5日 <font color='red'>▲ 2.42%</font>"
+                  "content": "今日 <font color='red'>▲ 0.50%</font>\n5日 <font color='green'>▼ 0.33%</font>"
                 }
               }
             ]
@@ -142,7 +142,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**3. 通信设备** <font color='red'>【主力流入】</font>　<font color='grey'>行业 · 命中 16/91 · 覆盖 17.6%</font>\n<font color='grey'>榜内成交</font> 1397.76 亿（24.7%） · 较前4日均值 +1.8\n<font color='grey'>代表</font> 中际旭创 · 亨通光电 · 新易盛\n<font color='grey'>已合并</font> 电信业务(A股) · 通信网络设备及器件"
+                  "content": "**3. 存储芯片** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 26/206 · 覆盖 12.6%</font>\n<font color='grey'>榜内成交</font> 850.49 亿（22.3%） · 较前4日均值 -1.5\n<font color='grey'>代表</font> 兆易创新 · 长鑫科技 · 生益科技\n<font color='grey'>已合并</font> 半导体产品与设备Ⅱ(A股) · 信息技术(A股)"
                 }
               }
             ]
@@ -157,7 +157,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='red'>▲ 0.01%</font>\n5日 <font color='red'>▲ 2.27%</font>"
+                  "content": "今日 <font color='green'>▼ 0.12%</font>\n5日 <font color='green'>▼ 1.92%</font>"
                 }
               }
             ]
@@ -178,7 +178,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**4. 先进封装** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 26/204 · 覆盖 12.8%</font>\n<font color='grey'>榜内成交</font> 1544.57 亿（27.3%） · 较前4日均值 +2.2\n<font color='grey'>代表</font> 京东方A · 生益科技 · 天孚通信"
+                  "content": "**4. 数据中心(AIDC)** <font color='red'>【主力流入】</font>　<font color='grey'>概念 · 命中 40/671 · 覆盖 6.0%</font>\n<font color='grey'>榜内成交</font> 1877.45 亿（49.2%） · 较前4日均值 +3.2\n<font color='grey'>代表</font> 中际旭创 · 新易盛 · 东山精密"
                 }
               }
             ]
@@ -193,7 +193,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 0.44%</font>\n5日 <font color='red'>▲ 4.02%</font>"
+                  "content": "今日 <font color='red'>▲ 0.52%</font>\n5日 <font color='green'>▼ 0.14%</font>"
                 }
               }
             ]
@@ -215,7 +215,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**5. 通信线缆及配套** <font color='red'>【主力流入】</font>　<font color='grey'>行业 · 命中 5/12 · 覆盖 41.7%</font>\n<font color='grey'>榜内成交</font> 500.28 亿（8.8%） · 较前4日均值 +0.0\n<font color='grey'>代表</font> 亨通光电 · 中天科技 · 永鼎股份"
+                  "content": "**5. 印制电路板** <font color='red'>【主力流入】</font>　<font color='grey'>行业 · 命中 10/47 · 覆盖 21.3%</font>\n<font color='grey'>榜内成交</font> 440.75 亿（11.5%） · 较前4日均值 +3.0\n<font color='grey'>代表</font> 东山精密 · 沪电股份 · 生益科技\n<font color='grey'>已合并</font> 元件 · 电子设备、仪器和元件(A股)"
                 }
               }
             ]
@@ -230,7 +230,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='red'>▲ 0.36%</font>\n5日 <font color='red'>▲ 8.76%</font>"
+                  "content": "今日 <font color='red'>▲ 1.21%</font>\n5日 <font color='red'>▲ 2.22%</font>"
                 }
               }
             ]
@@ -251,7 +251,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**6. 元件** <font color='green'>【主力流出】</font>　<font color='grey'>行业 · 命中 13/63 · 覆盖 20.6%</font>\n<font color='grey'>榜内成交</font> 776.81 亿（13.7%） · 较前4日均值 -4.0\n<font color='grey'>代表</font> 生益科技 · 东山精密 · 风华高科\n<font color='grey'>已合并</font> 印制电路板"
+                  "content": "**6. 电信业务(A股)** <font color='red'>【主力流入】</font>　<font color='grey'>行业 · 命中 14/104 · 覆盖 13.5%</font>\n<font color='grey'>榜内成交</font> 770.79 亿（20.2%） · 较前4日均值 +4.2\n<font color='grey'>代表</font> 中际旭创 · 新易盛 · 天孚通信\n<font color='grey'>已合并</font> 通信设备Ⅲ(A股) · 通信设备Ⅳ(A股)"
                 }
               }
             ]
@@ -266,7 +266,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 2.29%</font>\n5日 <font color='red'>▲ 7.36%</font>"
+                  "content": "今日 <font color='red'>▲ 1.55%</font>\n5日 <font color='red'>▲ 4.11%</font>"
                 }
               }
             ]
@@ -288,7 +288,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**7. F5G概念** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 9/36 · 覆盖 25.0%</font>\n<font color='grey'>榜内成交</font> 764.01 亿（13.5%） · 较前4日均值 +0.5\n<font color='grey'>代表</font> 中际旭创 · 亨通光电 · 光迅科技"
+                  "content": "**7. 先进封装** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 18/218 · 覆盖 8.3%</font>\n<font color='grey'>榜内成交</font> 672.7 亿（17.6%） · 较前4日均值 -2.2\n<font color='grey'>代表</font> 天孚通信 · 寒武纪 · 光迅科技"
                 }
               }
             ]
@@ -303,7 +303,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 0.15%</font>\n5日 <font color='red'>▲ 2.84%</font>"
+                  "content": "今日 <font color='green'>▼ 0.09%</font>\n5日 <font color='green'>▼ 1.09%</font>"
                 }
               }
             ]
@@ -324,7 +324,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**8. PCB概念** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 24/236 · 覆盖 10.2%</font>\n<font color='grey'>榜内成交</font> 1450.68 亿（25.6%） · 较前4日均值 -2.8\n<font color='grey'>代表</font> 中国巨石 · 生益科技 · 东山精密"
+                  "content": "**8. 东数西算(算力)** <font color='red'>【主力流入】</font>　<font color='grey'>概念 · 命中 25/423 · 覆盖 5.9%</font>\n<font color='grey'>榜内成交</font> 930.57 亿（24.4%） · 较前4日均值 +2.8\n<font color='grey'>代表</font> 常山北明 · 立讯精密 · 寒武纪\n<font color='grey'>已合并</font> 阿里巴巴概念 · 腾讯概念"
                 }
               }
             ]
@@ -339,7 +339,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 1.22%</font>\n5日 <font color='red'>▲ 3.94%</font>"
+                  "content": "今日 <font color='red'>▲ 0.60%</font>\n5日 <font color='green'>▼ 1.56%</font>"
                 }
               }
             ]
@@ -361,7 +361,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**9. 数字芯片设计** <font color='green'>【主力流出】</font>　<font color='grey'>行业 · 命中 10/55 · 覆盖 18.2%</font>\n<font color='grey'>榜内成交</font> 605.34 亿（10.7%） · 较前4日均值 +1.8\n<font color='grey'>代表</font> 长鑫科技 · 寒武纪 · 兆易创新"
+                  "content": "**9. 华为概念** <font color='red'>【主力流入】</font>　<font color='grey'>概念 · 命中 36/1011 · 覆盖 3.6%</font>\n<font color='grey'>榜内成交</font> 1395.29 亿（36.5%） · 较前4日均值 +0.2\n<font color='grey'>代表</font> 东山精密 · 天孚通信 · 常山北明"
                 }
               }
             ]
@@ -376,7 +376,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 0.19%</font>\n5日 <font color='red'>▲ 2.06%</font>"
+                  "content": "今日 <font color='red'>▲ 0.59%</font>\n5日 <font color='green'>▼ 0.33%</font>"
                 }
               }
             ]
@@ -397,7 +397,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "**10. MiniLED** <font color='green'>【主力流出】</font>　<font color='grey'>概念 · 命中 14/108 · 覆盖 13.0%</font>\n<font color='grey'>榜内成交</font> 805.66 亿（14.2%） · 较前4日均值 +2.5\n<font color='grey'>代表</font> 京东方A · 生益科技 · 东山精密"
+                  "content": "**10. 半导体设备** <font color='green'>【主力流出】</font>　<font color='grey'>行业 · 命中 6/27 · 覆盖 22.2%</font>\n<font color='grey'>榜内成交</font> 208.14 亿（5.5%） · 较前4日均值 -1.2\n<font color='grey'>代表</font> 北方华创 · 拓荆科技 · 中微公司\n<font color='grey'>已合并</font> 专用设备制造业指数 · 专业设备制造业指数"
                 }
               }
             ]
@@ -412,7 +412,7 @@
                 "tag": "div",
                 "text": {
                   "tag": "lark_md",
-                  "content": "今日 <font color='green'>▼ 0.43%</font>\n5日 <font color='red'>▲ 3.71%</font>"
+                  "content": "今日 <font color='green'>▼ 1.71%</font>\n5日 <font color='green'>▼ 2.68%</font>"
                 }
               }
             ]
