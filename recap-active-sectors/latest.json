@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T17:24:54",
-  "trade_date": "20261217",
+  "generated_at": "2026-12-21T20:31:08",
+  "trade_date": "20261221",
   "top_n": 100,
   "min_count": 5,
   "recent_days": 5,
@@ -9,182 +9,83 @@
     "I"
   ],
   "top_stock_count": 100,
-  "active_sector_count": 163,
-  "theme_cluster_count": 95,
+  "active_sector_count": 161,
+  "theme_cluster_count": 101,
   "displayed_sector_count": 40,
   "sectors": [
     {
       "rank": 1,
-      "index_code": "886033.TI",
-      "name": "共封装光学(CPO)",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 32,
-      "hit_stocks": [
-        "中际旭创",
-        "新易盛",
-        "东山精密",
-        "天孚通信",
-        "立讯精密",
-        "源杰科技",
-        "华胜天成",
-        "工业富联",
-        "光迅科技",
-        "生益科技",
-        "胜宏科技",
-        "深南电路",
-        "亨通光电",
-        "光库科技",
-        "剑桥科技",
-        "太辰光",
-        "三环集团",
-        "华丰科技",
-        "长飞光纤",
-        "长芯博创",
-        "长电科技",
-        "超声电子",
-        "兴森科技",
-        "南亚新材",
-        "华工科技",
-        "豪威集团",
-        "仕佳光子",
-        "德福科技",
-        "科翔股份",
-        "上海贝岭",
-        "联讯仪器",
-        "青山纸业"
-      ],
-      "sector_size": 242,
-      "coverage_pct": 13.22,
-      "turnover_yi": 1511.64,
-      "turnover_share_pct": 39.59,
-      "baseline_hit_count": 27.5,
-      "hit_change": 4.5,
-      "today_pct": 0.84,
-      "recent_pct": 0.85,
-      "amplitude": 7.23,
-      "quote_available": true,
-      "related_sectors": [
-        "5G"
-      ],
-      "representatives": [
-        {
-          "ts_code": "300308.SZ",
-          "name": "中际旭创",
-          "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
-        },
-        {
-          "ts_code": "300502.SZ",
-          "name": "新易盛",
-          "in_top": true,
-          "pct_chg": 1.46,
-          "recent_pct": 10.09,
-          "amount_yi": 156.63
-        },
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "300394.SZ",
-          "name": "天孚通信",
-          "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "index_code": "885756.TI",
       "name": "芯片概念",
       "sector_type": "N",
       "type_label": "概念",
-      "hit_count": 54,
+      "hit_count": 50,
       "hit_stocks": [
         "中际旭创",
         "新易盛",
-        "东山精密",
-        "瑞芯微",
-        "立讯精密",
-        "寒武纪",
-        "源杰科技",
-        "沪电股份",
-        "兆易创新",
-        "华胜天成",
-        "工业富联",
         "长鑫科技",
-        "光迅科技",
-        "生益科技",
-        "北方华创",
-        "拓荆科技",
-        "胜宏科技",
-        "中芯国际",
-        "澜起科技",
-        "中微公司",
-        "香农芯创",
-        "华虹宏力",
-        "深南电路",
-        "海光信息",
-        "亨通光电",
-        "光库科技",
-        "慧博云通",
         "电科网安",
+        "寒武纪",
+        "东山精密",
+        "摩尔线程-U",
+        "瑞芯微",
+        "中国长城",
+        "工业富联",
+        "源杰科技",
+        "华虹宏力",
+        "兆易创新",
+        "海光信息",
+        "华胜天成",
+        "北方华创",
+        "中芯国际",
+        "中微公司",
+        "立讯精密",
+        "沪电股份",
+        "康强电子",
+        "光迅科技",
+        "长川科技",
+        "昆仑万维",
+        "拓荆科技",
+        "生益科技",
+        "盛合晶微",
+        "云南锗业",
+        "中科飞测",
+        "先导基电",
+        "深南电路",
+        "亨通光电",
+        "歌尔股份",
+        "澜起科技",
+        "胜宏科技",
         "华东重机",
         "四川长虹",
-        "长川科技",
-        "移远通信",
-        "太辰光",
-        "摩尔线程-U",
-        "江丰电子",
-        "中科飞测",
-        "浙大网新",
-        "长飞光纤",
-        "长芯博创",
-        "长电科技",
-        "神州数码",
-        "盛合晶微",
         "兴森科技",
-        "先导基电",
-        "华正新材",
-        "长盈精密",
-        "华工科技",
-        "豪威集团",
-        "仕佳光子",
-        "科翔股份",
-        "上海贝岭",
+        "慧博云通",
+        "中兴通讯",
+        "利欧股份",
+        "长电科技",
+        "美的集团",
+        "京东方Ａ",
+        "江丰电子",
+        "太辰光",
+        "协创数据",
+        "国盾量子",
         "华海清科",
-        "联讯仪器",
-        "中国长城"
+        "紫光股份"
       ],
       "sector_size": 948,
-      "coverage_pct": 5.7,
-      "turnover_yi": 2348.76,
-      "turnover_share_pct": 61.51,
-      "baseline_hit_count": 59.75,
-      "hit_change": -5.75,
-      "today_pct": 0.5,
-      "recent_pct": -0.33,
-      "amplitude": 4.63,
+      "coverage_pct": 5.27,
+      "turnover_yi": 1729.88,
+      "turnover_share_pct": 54.45,
+      "baseline_hit_count": 57.5,
+      "hit_change": -7.5,
+      "today_pct": 2.0,
+      "recent_pct": 1.85,
+      "amplitude": 4.82,
       "quote_available": true,
       "related_sectors": [
+        "信息技术(A股)",
         "计算机、通信和其他电子设备制造业指数",
+        "半导体产品与设备Ⅱ(A股)",
         "计算机通信和其他电子设备制造业指数",
         "制造业指数",
         "制造业指数"
@@ -194,196 +95,184 @@
           "ts_code": "300308.SZ",
           "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "300502.SZ",
-          "name": "新易盛",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 1.46,
-          "recent_pct": 10.09,
-          "amount_yi": 156.63
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         }
       ]
     },
     {
-      "rank": 3,
-      "index_code": "886042.TI",
-      "name": "存储芯片",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 26,
+      "rank": 2,
+      "index_code": "881121.TI",
+      "name": "半导体",
+      "sector_type": "I",
+      "type_label": "行业",
+      "hit_count": 21,
       "hit_stocks": [
-        "兆易创新",
         "长鑫科技",
-        "生益科技",
-        "北方华创",
-        "拓荆科技",
-        "中芯国际",
-        "澜起科技",
-        "中微公司",
-        "香农芯创",
+        "寒武纪",
+        "摩尔线程-U",
+        "瑞芯微",
+        "源杰科技",
         "华虹宏力",
-        "深南电路",
+        "兆易创新",
+        "海光信息",
+        "北方华创",
+        "中芯国际",
+        "中微公司",
+        "康强电子",
         "长川科技",
-        "江丰电子",
-        "中科飞测",
-        "长电科技",
-        "神州数码",
+        "拓荆科技",
         "盛合晶微",
-        "兴森科技",
+        "中科飞测",
         "先导基电",
-        "南亚新材",
-        "华工科技",
-        "德福科技",
-        "科翔股份",
-        "上海贝岭",
-        "华海清科",
-        "联讯仪器"
+        "澜起科技",
+        "长电科技",
+        "江丰电子",
+        "华海清科"
       ],
-      "sector_size": 206,
-      "coverage_pct": 12.62,
-      "turnover_yi": 850.49,
-      "turnover_share_pct": 22.27,
-      "baseline_hit_count": 27.5,
-      "hit_change": -1.5,
-      "today_pct": -0.12,
-      "recent_pct": -1.92,
-      "amplitude": 6.08,
+      "sector_size": 191,
+      "coverage_pct": 10.99,
+      "turnover_yi": 769.19,
+      "turnover_share_pct": 24.21,
+      "baseline_hit_count": 23.5,
+      "hit_change": -2.5,
+      "today_pct": 0.83,
+      "recent_pct": 2.56,
+      "amplitude": 6.9,
       "quote_available": true,
       "related_sectors": [
-        "半导体产品与设备Ⅱ(A股)",
-        "信息技术(A股)",
-        "半导体",
-        "半导体产品与设备Ⅲ(A股)"
+        "半导体产品与设备Ⅲ(A股)",
+        "存储芯片"
       ],
       "representatives": [
         {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
           "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
         },
         {
           "ts_code": "688825.SH",
           "name": "长鑫科技",
           "in_top": true,
-          "pct_chg": 0.72,
-          "recent_pct": -2.95,
-          "amount_yi": 53.77
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
         },
         {
-          "ts_code": "600183.SH",
-          "name": "生益科技",
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
           "in_top": true,
-          "pct_chg": 3.25,
-          "recent_pct": 1.88,
-          "amount_yi": 47.16
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
         },
         {
-          "ts_code": "002371.SZ",
-          "name": "北方华创",
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
           "in_top": true,
-          "pct_chg": -1.45,
-          "recent_pct": -1.09,
-          "amount_yi": 45.52
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
         },
         {
-          "ts_code": "688072.SH",
-          "name": "拓荆科技",
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
           "in_top": true,
-          "pct_chg": -5.79,
-          "recent_pct": -8.29,
-          "amount_yi": 43.66
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
         }
       ]
     },
     {
-      "rank": 4,
+      "rank": 3,
       "index_code": "885887.TI",
       "name": "数据中心(AIDC)",
       "sector_type": "N",
       "type_label": "概念",
-      "hit_count": 40,
+      "hit_count": 35,
       "hit_stocks": [
         "中际旭创",
         "新易盛",
+        "寒武纪",
         "东山精密",
         "天孚通信",
         "常山北明",
-        "立讯精密",
-        "寒武纪",
-        "源杰科技",
-        "沪电股份",
-        "华胜天成",
+        "中国长城",
         "工业富联",
+        "源杰科技",
+        "二六三",
+        "华胜天成",
+        "立讯精密",
+        "沪电股份",
         "光迅科技",
-        "胜宏科技",
-        "澜起科技",
-        "香农芯创",
+        "荣联科技",
+        "网宿科技",
+        "深信服",
+        "阳光电源",
+        "绿盟科技",
         "深南电路",
         "亨通光电",
         "三花智控",
-        "光库科技",
+        "澜起科技",
+        "胜宏科技",
         "四川长虹",
-        "太辰光",
-        "三环集团",
-        "二六三",
-        "华丰科技",
-        "浙大网新",
-        "长飞光纤",
-        "中恒电气",
-        "长芯博创",
-        "长电科技",
-        "网宿科技",
-        "超声电子",
+        "中兴通讯",
         "拓普集团",
-        "绿盟科技",
-        "神州数码",
-        "荣联科技",
-        "仕佳光子",
-        "科翔股份",
-        "冰山冷热",
-        "中国长城",
-        "青山纸业"
+        "利欧股份",
+        "华丰科技",
+        "长电科技",
+        "美的集团",
+        "中恒电气",
+        "太辰光",
+        "协创数据",
+        "紫光股份"
       ],
       "sector_size": 671,
-      "coverage_pct": 5.96,
-      "turnover_yi": 1877.45,
-      "turnover_share_pct": 49.17,
-      "baseline_hit_count": 36.75,
-      "hit_change": 3.25,
-      "today_pct": 0.52,
-      "recent_pct": -0.14,
-      "amplitude": 3.97,
+      "coverage_pct": 5.22,
+      "turnover_yi": 1198.16,
+      "turnover_share_pct": 37.71,
+      "baseline_hit_count": 38.5,
+      "hit_change": -3.5,
+      "today_pct": 2.58,
+      "recent_pct": 1.2,
+      "amplitude": 4.06,
       "quote_available": true,
       "related_sectors": [],
       "representatives": [
@@ -391,72 +280,2251 @@
           "ts_code": "300308.SZ",
           "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "300502.SZ",
-          "name": "新易盛",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 1.46,
-          "recent_pct": 10.09,
-          "amount_yi": 156.63
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "300394.SZ",
-          "name": "天孚通信",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "000158.SZ",
-          "name": "常山北明",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": -9.76,
-          "recent_pct": -27.56,
-          "amount_yi": 76.98
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "index_code": "886033.TI",
+      "name": "共封装光学(CPO)",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 20,
+      "hit_stocks": [
+        "中际旭创",
+        "新易盛",
+        "东山精密",
+        "天孚通信",
+        "工业富联",
+        "源杰科技",
+        "华胜天成",
+        "立讯精密",
+        "光迅科技",
+        "生益科技",
+        "深南电路",
+        "亨通光电",
+        "胜宏科技",
+        "兴森科技",
+        "华丰科技",
+        "长电科技",
+        "京东方Ａ",
+        "太辰光",
+        "协创数据",
+        "紫光股份"
+      ],
+      "sector_size": 242,
+      "coverage_pct": 8.26,
+      "turnover_yi": 730.99,
+      "turnover_share_pct": 23.01,
+      "baseline_hit_count": 28.75,
+      "hit_change": -8.75,
+      "today_pct": 1.61,
+      "recent_pct": 1.92,
+      "amplitude": 7.17,
+      "quote_available": true,
+      "related_sectors": [
+        "5G"
+      ],
+      "representatives": [
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         }
       ]
     },
     {
       "rank": 5,
+      "index_code": "885806.TI",
+      "name": "华为概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 38,
+      "hit_stocks": [
+        "电科网安",
+        "东山精密",
+        "天孚通信",
+        "瑞芯微",
+        "常山北明",
+        "中国长城",
+        "蓝色光标",
+        "华胜天成",
+        "蓝思科技",
+        "立讯精密",
+        "沪电股份",
+        "拓维信息",
+        "国光电器",
+        "光迅科技",
+        "昆仑万维",
+        "荣联科技",
+        "生益科技",
+        "科大讯飞",
+        "绿盟科技",
+        "东信和平",
+        "云南锗业",
+        "福莱新材",
+        "深南电路",
+        "亨通光电",
+        "歌尔股份",
+        "四川长虹",
+        "兆威机电",
+        "兴森科技",
+        "慧博云通",
+        "利欧股份",
+        "华丰科技",
+        "易点天下",
+        "美的集团",
+        "京东方Ａ",
+        "中恒电气",
+        "神州信息",
+        "芒果超媒",
+        "江淮汽车"
+      ],
+      "sector_size": 1009,
+      "coverage_pct": 3.77,
+      "turnover_yi": 1149.68,
+      "turnover_share_pct": 36.19,
+      "baseline_hit_count": 36.25,
+      "hit_change": 1.75,
+      "today_pct": 3.28,
+      "recent_pct": 1.9,
+      "amplitude": 4.7,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "index_code": "885611.TI",
+      "name": "阿里巴巴概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 21,
+      "hit_stocks": [
+        "长鑫科技",
+        "寒武纪",
+        "常山北明",
+        "工业富联",
+        "海光信息",
+        "二六三",
+        "蓝色光标",
+        "华胜天成",
+        "拓维信息",
+        "光迅科技",
+        "昆仑万维",
+        "荣联科技",
+        "科大讯飞",
+        "绿盟科技",
+        "慧博云通",
+        "华丰科技",
+        "易点天下",
+        "中恒电气",
+        "神州信息",
+        "芒果超媒",
+        "紫光股份"
+      ],
+      "sector_size": 346,
+      "coverage_pct": 6.07,
+      "turnover_yi": 708.84,
+      "turnover_share_pct": 22.31,
+      "baseline_hit_count": 20.25,
+      "hit_change": 0.75,
+      "today_pct": 3.97,
+      "recent_pct": 1.9,
+      "amplitude": 5.29,
+      "quote_available": true,
+      "related_sectors": [
+        "腾讯概念"
+      ],
+      "representatives": [
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "index_code": "886009.TI",
+      "name": "先进封装",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 17,
+      "hit_stocks": [
+        "寒武纪",
+        "天孚通信",
+        "北方华创",
+        "蓝思科技",
+        "中微公司",
+        "康强电子",
+        "光迅科技",
+        "长川科技",
+        "拓荆科技",
+        "生益科技",
+        "盛合晶微",
+        "中科飞测",
+        "深南电路",
+        "兴森科技",
+        "长电科技",
+        "京东方Ａ",
+        "华海清科"
+      ],
+      "sector_size": 218,
+      "coverage_pct": 7.8,
+      "turnover_yi": 529.48,
+      "turnover_share_pct": 16.67,
+      "baseline_hit_count": 19.5,
+      "hit_change": -2.5,
+      "today_pct": 1.28,
+      "recent_pct": 1.43,
+      "amplitude": 5.91,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "index_code": "885957.TI",
+      "name": "东数西算(算力)",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 23,
+      "hit_stocks": [
+        "寒武纪",
+        "常山北明",
+        "中国长城",
+        "工业富联",
+        "海光信息",
+        "华胜天成",
+        "立讯精密",
+        "拓维信息",
+        "光迅科技",
+        "昆仑万维",
+        "荣联科技",
+        "网宿科技",
+        "深信服",
+        "科大讯飞",
+        "绿盟科技",
+        "深南电路",
+        "胜宏科技",
+        "中兴通讯",
+        "华丰科技",
+        "中恒电气",
+        "协创数据",
+        "紫光股份",
+        "顺灏股份"
+      ],
+      "sector_size": 423,
+      "coverage_pct": 5.44,
+      "turnover_yi": 705.58,
+      "turnover_share_pct": 22.21,
+      "baseline_hit_count": 23.5,
+      "hit_change": -0.5,
+      "today_pct": 3.09,
+      "recent_pct": 1.05,
+      "amplitude": 4.62,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        },
+        {
+          "ts_code": "688256.SH",
+          "name": "寒武纪",
+          "in_top": true,
+          "pct_chg": -2.51,
+          "recent_pct": -5.89,
+          "amount_yi": 63.84
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "index_code": "884229.TI",
+      "name": "半导体设备",
+      "sector_type": "I",
+      "type_label": "行业",
+      "hit_count": 6,
+      "hit_stocks": [
+        "北方华创",
+        "中微公司",
+        "长川科技",
+        "拓荆科技",
+        "中科飞测",
+        "华海清科"
+      ],
+      "sector_size": 28,
+      "coverage_pct": 21.43,
+      "turnover_yi": 174.13,
+      "turnover_share_pct": 5.48,
+      "baseline_hit_count": 6.0,
+      "hit_change": 0.0,
+      "today_pct": -0.28,
+      "recent_pct": 2.43,
+      "amplitude": 9.38,
+      "quote_available": true,
+      "related_sectors": [
+        "专业设备制造业指数",
+        "专用设备制造业指数"
+      ],
+      "representatives": [
+        {
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
+          "in_top": true,
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
+        },
+        {
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
+          "in_top": true,
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
+        },
+        {
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
+          "in_top": true,
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
+        },
+        {
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
+          "in_top": true,
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
+        },
+        {
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
+          "in_top": true,
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "index_code": "885840.TI",
+      "name": "人民币贬值受益",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 26,
+      "hit_stocks": [
+        "中际旭创",
+        "新易盛",
+        "长鑫科技",
+        "东山精密",
+        "天孚通信",
+        "九安医疗",
+        "兆易创新",
+        "药明康德",
+        "蓝思科技",
+        "东方海洋",
+        "立讯精密",
+        "沪电股份",
+        "赤峰黄金",
+        "国光电器",
+        "昆仑万维",
+        "网宿科技",
+        "歌尔股份",
+        "澜起科技",
+        "胜宏科技",
+        "巨轮智能",
+        "易点天下",
+        "长电科技",
+        "康龙化成",
+        "太辰光",
+        "宇树科技-W",
+        "协创数据"
+      ],
+      "sector_size": 614,
+      "coverage_pct": 4.23,
+      "turnover_yi": 979.29,
+      "turnover_share_pct": 30.82,
+      "baseline_hit_count": 22.5,
+      "hit_change": 3.5,
+      "today_pct": 2.34,
+      "recent_pct": 2.06,
+      "amplitude": 3.57,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "index_code": "885728.TI",
+      "name": "人工智能",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 36,
+      "hit_stocks": [
+        "电科网安",
+        "寒武纪",
+        "摩尔线程-U",
+        "瑞芯微",
+        "常山北明",
+        "中国长城",
+        "工业富联",
+        "海光信息",
+        "二六三",
+        "蓝色光标",
+        "华胜天成",
+        "拓维信息",
+        "国光电器",
+        "昆仑万维",
+        "荣联科技",
+        "网宿科技",
+        "深信服",
+        "科大讯飞",
+        "绿盟科技",
+        "歌尔股份",
+        "澜起科技",
+        "四川长虹",
+        "慧博云通",
+        "中兴通讯",
+        "利欧股份",
+        "恒瑞医药",
+        "易点天下",
+        "长电科技",
+        "康龙化成",
+        "京东方Ａ",
+        "神州信息",
+        "芒果超媒",
+        "东方财富",
+        "宇树科技-W",
+        "协创数据",
+        "紫光股份"
+      ],
+      "sector_size": 1088,
+      "coverage_pct": 3.31,
+      "turnover_yi": 1110.24,
+      "turnover_share_pct": 34.95,
+      "baseline_hit_count": 27.25,
+      "hit_change": 8.75,
+      "today_pct": 3.5,
+      "recent_pct": 1.91,
+      "amplitude": 4.72,
+      "quote_available": true,
+      "related_sectors": [
+        "DeepSeek概念",
+        "AI应用",
+        "AI智能体",
+        "AIGC概念",
+        "AI视频",
+        "短剧游戏",
+        "媒体与娱乐(A股)",
+        "跨境电商"
+      ],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "index_code": "884262.TI",
+      "name": "通信网络设备及器件",
+      "sector_type": "I",
+      "type_label": "行业",
+      "hit_count": 6,
+      "hit_stocks": [
+        "中际旭创",
+        "新易盛",
+        "天孚通信",
+        "光迅科技",
+        "中兴通讯",
+        "太辰光"
+      ],
+      "sector_size": 41,
+      "coverage_pct": 14.63,
+      "turnover_yi": 316.33,
+      "turnover_share_pct": 9.96,
+      "baseline_hit_count": 7.5,
+      "hit_change": -1.5,
+      "today_pct": 2.06,
+      "recent_pct": 2.14,
+      "amplitude": 8.02,
+      "quote_available": true,
+      "related_sectors": [
+        "电信业务(A股)",
+        "通讯业务(A股)",
+        "通信设备Ⅲ(A股)",
+        "通信设备Ⅳ(A股)",
+        "通信设备"
+      ],
+      "representatives": [
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "index_code": "885797.TI",
+      "name": "百度概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 16,
+      "hit_stocks": [
+        "瑞芯微",
+        "常山北明",
+        "中国长城",
+        "海光信息",
+        "蓝色光标",
+        "华胜天成",
+        "国光电器",
+        "光迅科技",
+        "荣联科技",
+        "四川长虹",
+        "慧博云通",
+        "中兴通讯",
+        "利欧股份",
+        "易点天下",
+        "中恒电气",
+        "江淮汽车"
+      ],
+      "sector_size": 229,
+      "coverage_pct": 6.99,
+      "turnover_yi": 502.37,
+      "turnover_share_pct": 15.81,
+      "baseline_hit_count": 12.25,
+      "hit_change": 3.75,
+      "today_pct": 4.0,
+      "recent_pct": 1.8,
+      "amplitude": 5.36,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "index_code": "884287.TI",
+      "name": "数字芯片设计",
+      "sector_type": "I",
+      "type_label": "行业",
+      "hit_count": 7,
+      "hit_stocks": [
+        "长鑫科技",
+        "寒武纪",
+        "摩尔线程-U",
+        "瑞芯微",
+        "兆易创新",
+        "海光信息",
+        "澜起科技"
+      ],
+      "sector_size": 58,
+      "coverage_pct": 12.07,
+      "turnover_yi": 352.66,
+      "turnover_share_pct": 11.1,
+      "baseline_hit_count": 8.0,
+      "hit_change": -1.0,
+      "today_pct": 1.98,
+      "recent_pct": 4.56,
+      "amplitude": 8.12,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "index_code": "885459.TI",
+      "name": "网络安全",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 14,
+      "hit_stocks": [
+        "电科网安",
+        "常山北明",
+        "中国长城",
+        "二六三",
+        "华胜天成",
+        "荣联科技",
+        "网宿科技",
+        "深信服",
+        "绿盟科技",
+        "东信和平",
+        "亨通光电",
+        "中兴通讯",
+        "神州信息",
+        "紫光股份"
+      ],
+      "sector_size": 196,
+      "coverage_pct": 7.14,
+      "turnover_yi": 455.1,
+      "turnover_share_pct": 14.32,
+      "baseline_hit_count": 10.75,
+      "hit_change": 3.25,
+      "today_pct": 5.86,
+      "recent_pct": 4.4,
+      "amplitude": 9.6,
+      "quote_available": true,
+      "related_sectors": [
+        "区块链",
+        "信创",
+        "数据安全",
+        "软件与服务(A股)",
+        "华为鲲鹏",
+        "智慧城市",
+        "数据要素",
+        "IT服务",
+        "IT服务Ⅲ",
+        "信息技术服务(A股)",
+        "信息科技咨询与其它服务(A股)",
+        "互联网金融"
+      ],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "index_code": "886069.TI",
+      "name": "人形机器人",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 23,
+      "hit_stocks": [
+        "东山精密",
+        "摩尔线程-U",
+        "瑞芯微",
+        "工业富联",
+        "兆易创新",
+        "蓝思科技",
+        "立讯精密",
+        "五洲新春",
+        "绿的谐波",
+        "科大讯飞",
+        "福莱新材",
+        "亨通光电",
+        "三花智控",
+        "胜宏科技",
+        "兆威机电",
+        "巨轮智能",
+        "中兴通讯",
+        "拓普集团",
+        "华丰科技",
+        "美的集团",
+        "北特科技",
+        "宇树科技-W",
+        "协创数据"
+      ],
+      "sector_size": 508,
+      "coverage_pct": 4.53,
+      "turnover_yi": 683.45,
+      "turnover_share_pct": 21.51,
+      "baseline_hit_count": 25.0,
+      "hit_change": -2.0,
+      "today_pct": 3.25,
+      "recent_pct": 4.29,
+      "amplitude": 6.4,
+      "quote_available": true,
+      "related_sectors": [
+        "机器人概念"
+      ],
+      "representatives": [
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "index_code": "885771.TI",
+      "name": "智能音箱",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 8,
+      "hit_stocks": [
+        "瑞芯微",
+        "立讯精密",
+        "国光电器",
+        "科大讯飞",
+        "歌尔股份",
+        "四川长虹",
+        "慧博云通",
+        "协创数据"
+      ],
+      "sector_size": 62,
+      "coverage_pct": 12.9,
+      "turnover_yi": 227.81,
+      "turnover_share_pct": 7.17,
+      "baseline_hit_count": 5.25,
+      "hit_change": 2.75,
+      "today_pct": 3.38,
+      "recent_pct": 6.35,
+      "amplitude": 8.89,
+      "quote_available": true,
+      "related_sectors": [
+        "智能穿戴",
+        "AI眼镜",
+        "智能家居"
+      ],
+      "representatives": [
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "index_code": "885730.TI",
+      "name": "量子科技",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 11,
+      "hit_stocks": [
+        "电科网安",
+        "中国长城",
+        "海光信息",
+        "光迅科技",
+        "网宿科技",
+        "科大讯飞",
+        "东信和平",
+        "亨通光电",
+        "中兴通讯",
+        "神州信息",
+        "国盾量子"
+      ],
+      "sector_size": 125,
+      "coverage_pct": 8.8,
+      "turnover_yi": 343.38,
+      "turnover_share_pct": 10.81,
+      "baseline_hit_count": 8.75,
+      "hit_change": 2.25,
+      "today_pct": 5.33,
+      "recent_pct": 4.37,
+      "amplitude": 9.59,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "index_code": "886044.TI",
+      "name": "液冷服务器",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 15,
+      "hit_stocks": [
+        "中际旭创",
+        "中国长城",
+        "工业富联",
+        "蓝思科技",
+        "立讯精密",
+        "光迅科技",
+        "网宿科技",
+        "亨通光电",
+        "三花智控",
+        "中兴通讯",
+        "拓普集团",
+        "利欧股份",
+        "华丰科技",
+        "美的集团",
+        "紫光股份"
+      ],
+      "sector_size": 244,
+      "coverage_pct": 6.15,
+      "turnover_yi": 486.19,
+      "turnover_share_pct": 15.3,
+      "baseline_hit_count": 13.25,
+      "hit_change": 1.75,
+      "today_pct": 2.32,
+      "recent_pct": 1.92,
+      "amplitude": 4.94,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        },
+        {
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
+          "in_top": true,
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "index_code": "885312.TI",
+      "name": "物联网",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 21,
+      "hit_stocks": [
+        "电科网安",
+        "瑞芯微",
+        "工业富联",
+        "兆易创新",
+        "二六三",
+        "中芯国际",
+        "拓维信息",
+        "荣联科技",
+        "深信服",
+        "东信和平",
+        "歌尔股份",
+        "胜宏科技",
+        "四川长虹",
+        "慧博云通",
+        "中兴通讯",
+        "长电科技",
+        "美的集团",
+        "京东方Ａ",
+        "神州信息",
+        "协创数据",
+        "紫光股份"
+      ],
+      "sector_size": 476,
+      "coverage_pct": 4.41,
+      "turnover_yi": 623.04,
+      "turnover_share_pct": 19.61,
+      "baseline_hit_count": 22.25,
+      "hit_change": -1.25,
+      "today_pct": 3.24,
+      "recent_pct": 2.27,
+      "amplitude": 5.01,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "index_code": "885785.TI",
+      "name": "小米概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 18,
+      "hit_stocks": [
+        "长鑫科技",
+        "东山精密",
+        "瑞芯微",
+        "九安医疗",
+        "兆易创新",
+        "二六三",
+        "蓝思科技",
+        "三花智控",
+        "歌尔股份",
+        "胜宏科技",
+        "四川长虹",
+        "兆威机电",
+        "慧博云通",
+        "拓普集团",
+        "利欧股份",
+        "易点天下",
+        "京东方Ａ",
+        "协创数据"
+      ],
+      "sector_size": 377,
+      "coverage_pct": 4.77,
+      "turnover_yi": 589.66,
+      "turnover_share_pct": 18.56,
+      "baseline_hit_count": 19.0,
+      "hit_change": -1.0,
+      "today_pct": 2.61,
+      "recent_pct": 2.77,
+      "amplitude": 5.13,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "index_code": "885709.TI",
+      "name": "虚拟现实",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 16,
+      "hit_stocks": [
+        "瑞芯微",
+        "工业富联",
+        "二六三",
+        "蓝色光标",
+        "蓝思科技",
+        "立讯精密",
+        "国光电器",
+        "昆仑万维",
+        "荣联科技",
+        "歌尔股份",
+        "胜宏科技",
+        "四川长虹",
+        "慧博云通",
+        "中兴通讯",
+        "京东方Ａ",
+        "芒果超媒"
+      ],
+      "sector_size": 287,
+      "coverage_pct": 5.57,
+      "turnover_yi": 485.31,
+      "turnover_share_pct": 15.28,
+      "baseline_hit_count": 11.75,
+      "hit_change": 4.25,
+      "today_pct": 3.13,
+      "recent_pct": 1.73,
+      "amplitude": 4.55,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        },
+        {
+          "ts_code": "603893.SH",
+          "name": "瑞芯微",
+          "in_top": true,
+          "pct_chg": 2.78,
+          "recent_pct": 13.22,
+          "amount_yi": 52.32
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "index_code": "885376.TI",
+      "name": "苹果概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 11,
+      "hit_stocks": [
+        "东山精密",
+        "工业富联",
+        "蓝思科技",
+        "立讯精密",
+        "国光电器",
+        "福莱新材",
+        "深南电路",
+        "歌尔股份",
+        "四川长虹",
+        "长电科技",
+        "京东方Ａ"
+      ],
+      "sector_size": 140,
+      "coverage_pct": 7.86,
+      "turnover_yi": 336.78,
+      "turnover_share_pct": 10.6,
+      "baseline_hit_count": 10.75,
+      "hit_change": 0.25,
+      "today_pct": 2.45,
+      "recent_pct": 3.74,
+      "amplitude": 7.33,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "index_code": "885362.TI",
+      "name": "云计算",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 14,
+      "hit_stocks": [
+        "常山北明",
+        "工业富联",
+        "二六三",
+        "华胜天成",
+        "拓维信息",
+        "荣联科技",
+        "网宿科技",
+        "深信服",
+        "科大讯飞",
+        "绿盟科技",
+        "慧博云通",
+        "易点天下",
+        "协创数据",
+        "紫光股份"
+      ],
+      "sector_size": 225,
+      "coverage_pct": 6.22,
+      "turnover_yi": 418.43,
+      "turnover_share_pct": 13.17,
+      "baseline_hit_count": 10.5,
+      "hit_change": 3.5,
+      "today_pct": 4.99,
+      "recent_pct": 2.82,
+      "amplitude": 7.31,
+      "quote_available": true,
+      "related_sectors": [
+        "信息传输软件和信息技术服务业指数",
+        "信息传输、软件和信息技术服务业指数",
+        "智慧政务",
+        "软件和信息技术服务业指数",
+        "软件和信息技术服务业指数",
+        "华为昇腾"
+      ],
+      "representatives": [
+        {
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
+          "in_top": true,
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
+        },
+        {
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
+          "in_top": true,
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
+        },
+        {
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
+          "in_top": true,
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
+        },
+        {
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
+          "in_top": true,
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
+        },
+        {
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
+          "in_top": true,
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "index_code": "886084.TI",
+      "name": "光纤概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 10,
+      "hit_stocks": [
+        "东山精密",
+        "天孚通信",
+        "源杰科技",
+        "蓝思科技",
+        "光迅科技",
+        "云南锗业",
+        "亨通光电",
+        "中兴通讯",
+        "京东方Ａ",
+        "太辰光"
+      ],
+      "sector_size": 121,
+      "coverage_pct": 8.26,
+      "turnover_yi": 331.78,
+      "turnover_share_pct": 10.44,
+      "baseline_hit_count": 12.0,
+      "hit_change": -2.0,
+      "today_pct": 1.6,
+      "recent_pct": 2.23,
+      "amplitude": 6.65,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        },
+        {
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
+          "in_top": true,
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "index_code": "885966.TI",
+      "name": "跨境支付(CIPS)",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 8,
+      "hit_stocks": [
+        "电科网安",
+        "招商银行",
+        "工商银行",
+        "东信和平",
+        "四川长虹",
+        "易点天下",
+        "农业银行",
+        "神州信息"
+      ],
+      "sector_size": 73,
+      "coverage_pct": 10.96,
+      "turnover_yi": 230.28,
+      "turnover_share_pct": 7.25,
+      "baseline_hit_count": 6.5,
+      "hit_change": 1.5,
+      "today_pct": 5.6,
+      "recent_pct": 4.03,
+      "amplitude": 9.26,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "index_code": "885844.TI",
+      "name": "国产操作系统",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 7,
+      "hit_stocks": [
+        "电科网安",
+        "寒武纪",
+        "中国长城",
+        "拓维信息",
+        "绿盟科技",
+        "中兴通讯",
+        "紫光股份"
+      ],
+      "sector_size": 67,
+      "coverage_pct": 10.45,
+      "turnover_yi": 272.6,
+      "turnover_share_pct": 8.58,
+      "baseline_hit_count": 5.75,
+      "hit_change": 1.25,
+      "today_pct": 5.41,
+      "recent_pct": 3.74,
+      "amplitude": 8.88,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "index_code": "886031.TI",
+      "name": "ChatGPT概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 11,
+      "hit_stocks": [
+        "蓝色光标",
+        "国光电器",
+        "昆仑万维",
+        "荣联科技",
+        "深信服",
+        "科大讯飞",
+        "四川长虹",
+        "慧博云通",
+        "中兴通讯",
+        "利欧股份",
+        "易点天下"
+      ],
+      "sector_size": 140,
+      "coverage_pct": 7.86,
+      "turnover_yi": 289.76,
+      "turnover_share_pct": 9.12,
+      "baseline_hit_count": 6.75,
+      "hit_change": 4.25,
+      "today_pct": 5.37,
+      "recent_pct": 2.46,
+      "amplitude": 6.59,
+      "quote_available": true,
+      "related_sectors": [
+        "多模态AI"
+      ],
+      "representatives": [
+        {
+          "ts_code": "300058.SZ",
+          "name": "蓝色光标",
+          "in_top": true,
+          "pct_chg": 7.33,
+          "recent_pct": 5.88,
+          "amount_yi": 41.07
+        },
+        {
+          "ts_code": "300058.SZ",
+          "name": "蓝色光标",
+          "in_top": true,
+          "pct_chg": 7.33,
+          "recent_pct": 5.88,
+          "amount_yi": 41.07
+        },
+        {
+          "ts_code": "300058.SZ",
+          "name": "蓝色光标",
+          "in_top": true,
+          "pct_chg": 7.33,
+          "recent_pct": 5.88,
+          "amount_yi": 41.07
+        },
+        {
+          "ts_code": "300058.SZ",
+          "name": "蓝色光标",
+          "in_top": true,
+          "pct_chg": 7.33,
+          "recent_pct": 5.88,
+          "amount_yi": 41.07
+        },
+        {
+          "ts_code": "300058.SZ",
+          "name": "蓝色光标",
+          "in_top": true,
+          "pct_chg": 7.33,
+          "recent_pct": 5.88,
+          "amount_yi": 41.07
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "index_code": "885783.TI",
+      "name": "工业互联网",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 19,
+      "hit_stocks": [
+        "电科网安",
+        "常山北明",
+        "工业富联",
+        "华胜天成",
+        "蓝思科技",
+        "中微公司",
+        "拓维信息",
+        "荣联科技",
+        "科大讯飞",
+        "绿盟科技",
+        "东信和平",
+        "歌尔股份",
+        "四川长虹",
+        "中兴通讯",
+        "美的集团",
+        "京东方Ａ",
+        "中恒电气",
+        "紫光股份",
+        "江淮汽车"
+      ],
+      "sector_size": 446,
+      "coverage_pct": 4.26,
+      "turnover_yi": 566.93,
+      "turnover_share_pct": 17.84,
+      "baseline_hit_count": 16.25,
+      "hit_change": 2.75,
+      "today_pct": 2.86,
+      "recent_pct": 2.1,
+      "amplitude": 4.24,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        },
+        {
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
+          "in_top": true,
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "index_code": "885787.TI",
+      "name": "独角兽概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 10,
+      "hit_stocks": [
+        "昆仑万维",
+        "荣联科技",
+        "科大讯飞",
+        "绿盟科技",
+        "歌尔股份",
+        "利欧股份",
+        "西安饮食",
+        "易点天下",
+        "中国平安",
+        "芒果超媒"
+      ],
+      "sector_size": 110,
+      "coverage_pct": 9.09,
+      "turnover_yi": 233.96,
+      "turnover_share_pct": 7.36,
+      "baseline_hit_count": 3.75,
+      "hit_change": 6.25,
+      "today_pct": 3.41,
+      "recent_pct": 1.39,
+      "amplitude": 4.08,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "300418.SZ",
+          "name": "昆仑万维",
+          "in_top": true,
+          "pct_chg": 9.04,
+          "recent_pct": 5.57,
+          "amount_yi": 29.69
+        },
+        {
+          "ts_code": "300418.SZ",
+          "name": "昆仑万维",
+          "in_top": true,
+          "pct_chg": 9.04,
+          "recent_pct": 5.57,
+          "amount_yi": 29.69
+        },
+        {
+          "ts_code": "300418.SZ",
+          "name": "昆仑万维",
+          "in_top": true,
+          "pct_chg": 9.04,
+          "recent_pct": 5.57,
+          "amount_yi": 29.69
+        },
+        {
+          "ts_code": "300418.SZ",
+          "name": "昆仑万维",
+          "in_top": true,
+          "pct_chg": 9.04,
+          "recent_pct": 5.57,
+          "amount_yi": 29.69
+        },
+        {
+          "ts_code": "300418.SZ",
+          "name": "昆仑万维",
+          "in_top": true,
+          "pct_chg": 9.04,
+          "recent_pct": 5.57,
+          "amount_yi": 29.69
+        }
+      ]
+    },
+    {
+      "rank": 31,
       "index_code": "884092.TI",
       "name": "印制电路板",
       "sector_type": "I",
       "type_label": "行业",
-      "hit_count": 10,
+      "hit_count": 6,
       "hit_stocks": [
         "东山精密",
         "沪电股份",
         "生益科技",
-        "胜宏科技",
         "深南电路",
-        "超声电子",
-        "兴森科技",
-        "华正新材",
-        "南亚新材",
-        "科翔股份"
+        "胜宏科技",
+        "兴森科技"
       ],
       "sector_size": 47,
-      "coverage_pct": 21.28,
-      "turnover_yi": 440.75,
-      "turnover_share_pct": 11.54,
-      "baseline_hit_count": 7.0,
-      "hit_change": 3.0,
-      "today_pct": 1.21,
-      "recent_pct": 2.22,
-      "amplitude": 8.41,
+      "coverage_pct": 12.77,
+      "turnover_yi": 188.27,
+      "turnover_share_pct": 5.93,
+      "baseline_hit_count": 7.75,
+      "hit_change": -1.75,
+      "today_pct": 0.84,
+      "recent_pct": 1.04,
+      "amplitude": 8.62,
       "quote_available": true,
       "related_sectors": [
         "元件",
@@ -468,512 +2536,79 @@
           "ts_code": "002384.SZ",
           "name": "东山精密",
           "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
-        {
-          "ts_code": "002463.SZ",
-          "name": "沪电股份",
-          "in_top": true,
-          "pct_chg": 3.9,
-          "recent_pct": 3.92,
-          "amount_yi": 61.4
-        },
-        {
-          "ts_code": "600183.SH",
-          "name": "生益科技",
-          "in_top": true,
-          "pct_chg": 3.25,
-          "recent_pct": 1.88,
-          "amount_yi": 47.16
-        },
-        {
-          "ts_code": "300476.SZ",
-          "name": "胜宏科技",
-          "in_top": true,
-          "pct_chg": 1.68,
-          "recent_pct": 0.88,
-          "amount_yi": 41.03
-        },
-        {
-          "ts_code": "002916.SZ",
-          "name": "深南电路",
-          "in_top": true,
-          "pct_chg": 2.02,
-          "recent_pct": -3.42,
-          "amount_yi": 37.18
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "index_code": "700340.TI",
-      "name": "电信业务(A股)",
-      "sector_type": "I",
-      "type_label": "行业",
-      "hit_count": 14,
-      "hit_stocks": [
-        "中际旭创",
-        "新易盛",
-        "天孚通信",
-        "光迅科技",
-        "亨通光电",
-        "光库科技",
-        "剑桥科技",
-        "移远通信",
-        "太辰光",
-        "二六三",
-        "长飞光纤",
-        "长芯博创",
-        "广和通",
-        "仕佳光子"
-      ],
-      "sector_size": 104,
-      "coverage_pct": 13.46,
-      "turnover_yi": 770.79,
-      "turnover_share_pct": 20.19,
-      "baseline_hit_count": 9.75,
-      "hit_change": 4.25,
-      "today_pct": 1.55,
-      "recent_pct": 4.11,
-      "amplitude": 7.94,
-      "quote_available": true,
-      "related_sectors": [
-        "通信设备Ⅲ(A股)",
-        "通信设备Ⅳ(A股)",
-        "通信设备",
-        "通信网络设备及器件",
-        "F5G概念",
-        "光纤概念",
-        "通讯业务(A股)"
-      ],
-      "representatives": [
-        {
-          "ts_code": "300308.SZ",
-          "name": "中际旭创",
-          "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
-        },
-        {
-          "ts_code": "300502.SZ",
-          "name": "新易盛",
-          "in_top": true,
-          "pct_chg": 1.46,
-          "recent_pct": 10.09,
-          "amount_yi": 156.63
-        },
-        {
-          "ts_code": "300394.SZ",
-          "name": "天孚通信",
-          "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
-        },
-        {
-          "ts_code": "002281.SZ",
-          "name": "光迅科技",
-          "in_top": true,
-          "pct_chg": 1.05,
-          "recent_pct": -0.19,
-          "amount_yi": 51.17
-        },
-        {
-          "ts_code": "600487.SH",
-          "name": "亨通光电",
-          "in_top": true,
-          "pct_chg": 0.67,
-          "recent_pct": 0.03,
-          "amount_yi": 35.82
-        }
-      ]
-    },
-    {
-      "rank": 7,
-      "index_code": "886009.TI",
-      "name": "先进封装",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 18,
-      "hit_stocks": [
-        "天孚通信",
-        "寒武纪",
-        "光迅科技",
-        "生益科技",
-        "北方华创",
-        "拓荆科技",
-        "中微公司",
-        "深南电路",
-        "长川科技",
-        "移远通信",
-        "中科飞测",
-        "长电科技",
-        "盛合晶微",
-        "兴森科技",
-        "华正新材",
-        "华工科技",
-        "科翔股份",
-        "华海清科"
-      ],
-      "sector_size": 218,
-      "coverage_pct": 8.26,
-      "turnover_yi": 672.7,
-      "turnover_share_pct": 17.62,
-      "baseline_hit_count": 20.25,
-      "hit_change": -2.25,
-      "today_pct": -0.09,
-      "recent_pct": -1.09,
-      "amplitude": 6.03,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "300394.SZ",
-          "name": "天孚通信",
-          "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
-        },
-        {
-          "ts_code": "688256.SH",
-          "name": "寒武纪",
-          "in_top": true,
-          "pct_chg": -0.26,
-          "recent_pct": -7.1,
-          "amount_yi": 67.6
-        },
-        {
-          "ts_code": "002281.SZ",
-          "name": "光迅科技",
-          "in_top": true,
-          "pct_chg": 1.05,
-          "recent_pct": -0.19,
-          "amount_yi": 51.17
-        },
-        {
-          "ts_code": "600183.SH",
-          "name": "生益科技",
-          "in_top": true,
-          "pct_chg": 3.25,
-          "recent_pct": 1.88,
-          "amount_yi": 47.16
-        },
-        {
-          "ts_code": "002371.SZ",
-          "name": "北方华创",
-          "in_top": true,
-          "pct_chg": -1.45,
-          "recent_pct": -1.09,
-          "amount_yi": 45.52
-        }
-      ]
-    },
-    {
-      "rank": 8,
-      "index_code": "885957.TI",
-      "name": "东数西算(算力)",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 25,
-      "hit_stocks": [
-        "常山北明",
-        "立讯精密",
-        "寒武纪",
-        "华胜天成",
-        "工业富联",
-        "光迅科技",
-        "胜宏科技",
-        "香农芯创",
-        "拓维信息",
-        "深南电路",
-        "海光信息",
-        "移远通信",
-        "华丰科技",
-        "浙大网新",
-        "长飞光纤",
-        "中恒电气",
-        "网宿科技",
-        "超声电子",
-        "绿盟科技",
-        "神州数码",
-        "广和通",
-        "荣联科技",
-        "长盈精密",
-        "华工科技",
-        "中国长城"
-      ],
-      "sector_size": 423,
-      "coverage_pct": 5.91,
-      "turnover_yi": 930.57,
-      "turnover_share_pct": 24.37,
-      "baseline_hit_count": 22.25,
-      "hit_change": 2.75,
-      "today_pct": 0.6,
-      "recent_pct": -1.56,
-      "amplitude": 4.87,
-      "quote_available": true,
-      "related_sectors": [
-        "阿里巴巴概念",
-        "腾讯概念"
-      ],
-      "representatives": [
-        {
-          "ts_code": "000158.SZ",
-          "name": "常山北明",
-          "in_top": true,
-          "pct_chg": -9.76,
-          "recent_pct": -27.56,
-          "amount_yi": 76.98
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "688256.SH",
-          "name": "寒武纪",
-          "in_top": true,
-          "pct_chg": -0.26,
-          "recent_pct": -7.1,
-          "amount_yi": 67.6
-        },
-        {
-          "ts_code": "600410.SH",
-          "name": "华胜天成",
-          "in_top": true,
-          "pct_chg": -4.02,
-          "recent_pct": -23.72,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        }
-      ]
-    },
-    {
-      "rank": 9,
-      "index_code": "885806.TI",
-      "name": "华为概念",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 36,
-      "hit_stocks": [
-        "东山精密",
-        "天孚通信",
-        "常山北明",
-        "瑞芯微",
-        "立讯精密",
-        "沪电股份",
-        "华胜天成",
-        "光迅科技",
-        "生益科技",
-        "拓维信息",
-        "深南电路",
-        "亨通光电",
-        "慧博云通",
-        "电科网安",
-        "四川长虹",
-        "剑桥科技",
-        "三环集团",
-        "华丰科技",
-        "浙大网新",
-        "中恒电气",
-        "长芯博创",
-        "绿盟科技",
-        "神州数码",
-        "神州信息",
-        "福莱新材",
-        "兴森科技",
-        "兆威机电",
-        "华正新材",
-        "南亚新材",
-        "荣联科技",
-        "长盈精密",
-        "华工科技",
-        "豪威集团",
-        "德福科技",
-        "蓝色光标",
-        "中国长城"
-      ],
-      "sector_size": 1011,
-      "coverage_pct": 3.56,
-      "turnover_yi": 1395.29,
-      "turnover_share_pct": 36.54,
-      "baseline_hit_count": 35.75,
-      "hit_change": 0.25,
-      "today_pct": 0.59,
-      "recent_pct": -0.33,
-      "amplitude": 3.92,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
         {
           "ts_code": "002384.SZ",
           "name": "东山精密",
           "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
         {
-          "ts_code": "300394.SZ",
-          "name": "天孚通信",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
         {
-          "ts_code": "000158.SZ",
-          "name": "常山北明",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": -9.76,
-          "recent_pct": -27.56,
-          "amount_yi": 76.98
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
         {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         }
       ]
     },
     {
-      "rank": 10,
-      "index_code": "884229.TI",
-      "name": "半导体设备",
-      "sector_type": "I",
-      "type_label": "行业",
-      "hit_count": 6,
-      "hit_stocks": [
-        "北方华创",
-        "拓荆科技",
-        "中微公司",
-        "长川科技",
-        "中科飞测",
-        "华海清科"
-      ],
-      "sector_size": 27,
-      "coverage_pct": 22.22,
-      "turnover_yi": 208.14,
-      "turnover_share_pct": 5.45,
-      "baseline_hit_count": 7.25,
-      "hit_change": -1.25,
-      "today_pct": -1.71,
-      "recent_pct": -2.68,
-      "amplitude": 9.38,
-      "quote_available": true,
-      "related_sectors": [
-        "专用设备制造业指数",
-        "专业设备制造业指数"
-      ],
-      "representatives": [
-        {
-          "ts_code": "002371.SZ",
-          "name": "北方华创",
-          "in_top": true,
-          "pct_chg": -1.45,
-          "recent_pct": -1.09,
-          "amount_yi": 45.52
-        },
-        {
-          "ts_code": "688072.SH",
-          "name": "拓荆科技",
-          "in_top": true,
-          "pct_chg": -5.79,
-          "recent_pct": -8.29,
-          "amount_yi": 43.66
-        },
-        {
-          "ts_code": "688012.SH",
-          "name": "中微公司",
-          "in_top": true,
-          "pct_chg": -0.87,
-          "recent_pct": -2.55,
-          "amount_yi": 39.42
-        },
-        {
-          "ts_code": "300604.SZ",
-          "name": "长川科技",
-          "in_top": true,
-          "pct_chg": -1.89,
-          "recent_pct": -8.18,
-          "amount_yi": 30.61
-        },
-        {
-          "ts_code": "688361.SH",
-          "name": "中科飞测",
-          "in_top": true,
-          "pct_chg": -4.79,
-          "recent_pct": -3.77,
-          "amount_yi": 27.73
-        }
-      ]
-    },
-    {
-      "rank": 11,
+      "rank": 32,
       "index_code": "885545.TI",
       "name": "汽车电子",
       "sector_type": "N",
       "type_label": "概念",
-      "hit_count": 22,
+      "hit_count": 17,
       "hit_stocks": [
         "中际旭创",
+        "电科网安",
+        "中国长城",
+        "兆易创新",
+        "中芯国际",
+        "蓝思科技",
         "立讯精密",
         "沪电股份",
-        "兆易创新",
         "生益科技",
-        "胜宏科技",
-        "中芯国际",
         "深南电路",
-        "电科网安",
-        "移远通信",
-        "长电科技",
-        "超声电子",
-        "拓普集团",
+        "歌尔股份",
+        "胜宏科技",
         "兆威机电",
-        "光洋股份",
-        "万向钱潮",
-        "广和通",
-        "华工科技",
-        "豪威集团",
-        "科翔股份",
-        "上海贝岭",
-        "中国长城"
+        "中兴通讯",
+        "拓普集团",
+        "长电科技",
+        "协创数据"
       ],
       "sector_size": 400,
-      "coverage_pct": 5.5,
-      "turnover_yi": 887.04,
-      "turnover_share_pct": 23.23,
-      "baseline_hit_count": 18.75,
-      "hit_change": 3.25,
-      "today_pct": 1.08,
-      "recent_pct": 1.98,
-      "amplitude": 6.37,
+      "coverage_pct": 4.25,
+      "turnover_yi": 593.25,
+      "turnover_share_pct": 18.67,
+      "baseline_hit_count": 20.25,
+      "hit_change": -3.25,
+      "today_pct": 2.43,
+      "recent_pct": 2.96,
+      "amplitude": 5.65,
       "quote_available": true,
       "related_sectors": [],
       "representatives": [
@@ -981,1257 +2616,305 @@
           "ts_code": "300308.SZ",
           "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "002463.SZ",
-          "name": "沪电股份",
-          "in_top": true,
-          "pct_chg": 3.9,
-          "recent_pct": 3.92,
-          "amount_yi": 61.4
-        },
-        {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
-          "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "600183.SH",
-          "name": "生益科技",
-          "in_top": true,
-          "pct_chg": 3.25,
-          "recent_pct": 1.88,
-          "amount_yi": 47.16
-        }
-      ]
-    },
-    {
-      "rank": 12,
-      "index_code": "884287.TI",
-      "name": "数字芯片设计",
-      "sector_type": "I",
-      "type_label": "行业",
-      "hit_count": 8,
-      "hit_stocks": [
-        "瑞芯微",
-        "寒武纪",
-        "兆易创新",
-        "长鑫科技",
-        "澜起科技",
-        "海光信息",
-        "摩尔线程-U",
-        "豪威集团"
-      ],
-      "sector_size": 58,
-      "coverage_pct": 13.79,
-      "turnover_yi": 388.07,
-      "turnover_share_pct": 10.16,
-      "baseline_hit_count": 8.75,
-      "hit_change": -0.75,
-      "today_pct": 1.65,
-      "recent_pct": 0.08,
-      "amplitude": 8.08,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "688256.SH",
-          "name": "寒武纪",
-          "in_top": true,
-          "pct_chg": -0.26,
-          "recent_pct": -7.1,
-          "amount_yi": 67.6
-        },
-        {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
-          "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "688825.SH",
-          "name": "长鑫科技",
-          "in_top": true,
-          "pct_chg": 0.72,
-          "recent_pct": -2.95,
-          "amount_yi": 53.77
-        },
-        {
-          "ts_code": "688008.SH",
-          "name": "澜起科技",
-          "in_top": true,
-          "pct_chg": 2.39,
-          "recent_pct": 1.73,
-          "amount_yi": 40.19
-        }
-      ]
-    },
-    {
-      "rank": 13,
-      "index_code": "886069.TI",
-      "name": "人形机器人",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 24,
-      "hit_stocks": [
-        "东山精密",
-        "瑞芯微",
-        "立讯精密",
-        "兆易创新",
-        "工业富联",
-        "五洲新春",
-        "胜宏科技",
-        "亨通光电",
-        "三花智控",
-        "移远通信",
-        "绿的谐波",
-        "摩尔线程-U",
-        "宇树科技-W",
-        "华丰科技",
-        "长飞光纤",
-        "拓普集团",
-        "福莱新材",
-        "兆威机电",
-        "光洋股份",
-        "万向钱潮",
-        "浙江荣泰",
-        "广和通",
-        "长盈精密",
-        "宁波东力"
-      ],
-      "sector_size": 508,
-      "coverage_pct": 4.72,
-      "turnover_yi": 945.18,
-      "turnover_share_pct": 24.75,
-      "baseline_hit_count": 22.75,
-      "hit_change": 1.25,
-      "today_pct": 1.09,
-      "recent_pct": 4.04,
-      "amplitude": 8.61,
-      "quote_available": true,
-      "related_sectors": [
-        "机器人概念"
-      ],
-      "representatives": [
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
-          "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        }
-      ]
-    },
-    {
-      "rank": 14,
-      "index_code": "885840.TI",
-      "name": "人民币贬值受益",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 23,
-      "hit_stocks": [
-        "中际旭创",
-        "新易盛",
-        "东山精密",
-        "天孚通信",
-        "立讯精密",
-        "沪电股份",
-        "兆易创新",
-        "长鑫科技",
-        "九安医疗",
-        "胜宏科技",
-        "东方海洋",
-        "澜起科技",
-        "香农芯创",
-        "剑桥科技",
-        "移远通信",
-        "太辰光",
-        "宇树科技-W",
-        "药明康德",
-        "长电科技",
-        "网宿科技",
-        "浙江荣泰",
-        "广和通",
-        "豪威集团"
-      ],
-      "sector_size": 614,
-      "coverage_pct": 3.75,
-      "turnover_yi": 1291.22,
-      "turnover_share_pct": 33.81,
-      "baseline_hit_count": 21.75,
-      "hit_change": 1.25,
-      "today_pct": 0.6,
-      "recent_pct": 1.58,
-      "amplitude": 4.35,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
         {
           "ts_code": "300308.SZ",
           "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
-        {
-          "ts_code": "300502.SZ",
-          "name": "新易盛",
-          "in_top": true,
-          "pct_chg": 1.46,
-          "recent_pct": 10.09,
-          "amount_yi": 156.63
-        },
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "300394.SZ",
-          "name": "天孚通信",
-          "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        }
-      ]
-    },
-    {
-      "rank": 15,
-      "index_code": "885875.TI",
-      "name": "MiniLED",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 10,
-      "hit_stocks": [
-        "东山精密",
-        "生益科技",
-        "中微公司",
-        "四川长虹",
-        "超声电子",
-        "华正新材",
-        "南亚新材",
-        "华工科技",
-        "德福科技",
-        "科翔股份"
-      ],
-      "sector_size": 108,
-      "coverage_pct": 9.26,
-      "turnover_yi": 391.79,
-      "turnover_share_pct": 10.26,
-      "baseline_hit_count": 7.75,
-      "hit_change": 2.25,
-      "today_pct": 0.67,
-      "recent_pct": 0.54,
-      "amplitude": 5.4,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "600183.SH",
-          "name": "生益科技",
-          "in_top": true,
-          "pct_chg": 3.25,
-          "recent_pct": 1.88,
-          "amount_yi": 47.16
-        },
-        {
-          "ts_code": "688012.SH",
-          "name": "中微公司",
-          "in_top": true,
-          "pct_chg": -0.87,
-          "recent_pct": -2.55,
-          "amount_yi": 39.42
-        },
-        {
-          "ts_code": "600839.SH",
-          "name": "四川长虹",
-          "in_top": true,
-          "pct_chg": 2.74,
-          "recent_pct": -22.97,
-          "amount_yi": 31.25
-        },
-        {
-          "ts_code": "000823.SZ",
-          "name": "超声电子",
-          "in_top": true,
-          "pct_chg": 0.34,
-          "recent_pct": 3.52,
-          "amount_yi": 25.79
-        }
-      ]
-    },
-    {
-      "rank": 16,
-      "index_code": "885800.TI",
-      "name": "消费电子概念",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 22,
-      "hit_stocks": [
-        "东山精密",
-        "瑞芯微",
-        "立讯精密",
-        "长鑫科技",
-        "中芯国际",
-        "澜起科技",
-        "华虹宏力",
-        "电科网安",
-        "四川长虹",
-        "移远通信",
-        "三环集团",
-        "超声电子",
-        "神州数码",
-        "福莱新材",
-        "光洋股份",
-        "广和通",
-        "华正新材",
-        "长盈精密",
-        "豪威集团",
-        "德福科技",
-        "科翔股份",
-        "中国长城"
-      ],
-      "sector_size": 522,
-      "coverage_pct": 4.21,
-      "turnover_yi": 836.2,
-      "turnover_share_pct": 21.9,
-      "baseline_hit_count": 20.75,
-      "hit_change": 1.25,
-      "today_pct": 1.45,
-      "recent_pct": 1.96,
-      "amplitude": 6.25,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "688825.SH",
-          "name": "长鑫科技",
-          "in_top": true,
-          "pct_chg": 0.72,
-          "recent_pct": -2.95,
-          "amount_yi": 53.77
-        },
-        {
-          "ts_code": "688981.SH",
-          "name": "中芯国际",
-          "in_top": true,
-          "pct_chg": -0.39,
-          "recent_pct": -6.1,
-          "amount_yi": 40.63
-        }
-      ]
-    },
-    {
-      "rank": 17,
-      "index_code": "886073.TI",
-      "name": "铜缆高速连接",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 7,
-      "hit_stocks": [
-        "立讯精密",
-        "太辰光",
-        "华丰科技",
-        "长飞光纤",
-        "长芯博创",
-        "长盈精密",
-        "华工科技"
-      ],
-      "sector_size": 49,
-      "coverage_pct": 14.29,
-      "turnover_yi": 226.95,
-      "turnover_share_pct": 5.94,
-      "baseline_hit_count": 4.75,
-      "hit_change": 2.25,
-      "today_pct": 0.69,
-      "recent_pct": 0.67,
-      "amplitude": 6.68,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "300570.SZ",
-          "name": "太辰光",
-          "in_top": true,
-          "pct_chg": 1.91,
-          "recent_pct": -6.95,
-          "amount_yi": 30.0
-        },
-        {
-          "ts_code": "688629.SH",
-          "name": "华丰科技",
-          "in_top": true,
-          "pct_chg": -2.34,
-          "recent_pct": -10.26,
-          "amount_yi": 28.26
-        },
-        {
-          "ts_code": "601869.SH",
-          "name": "长飞光纤",
-          "in_top": true,
-          "pct_chg": 2.22,
-          "recent_pct": -0.31,
-          "amount_yi": 26.69
-        },
-        {
-          "ts_code": "300548.SZ",
-          "name": "长芯博创",
-          "in_top": true,
-          "pct_chg": 2.96,
-          "recent_pct": 2.85,
-          "amount_yi": 26.05
-        }
-      ]
-    },
-    {
-      "rank": 18,
-      "index_code": "886035.TI",
-      "name": "毫米波雷达",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 11,
-      "hit_stocks": [
-        "立讯精密",
-        "沪电股份",
-        "生益科技",
-        "四川长虹",
-        "移远通信",
-        "长电科技",
-        "超声电子",
-        "兴森科技",
-        "广和通",
-        "华正新材",
-        "科翔股份"
-      ],
-      "sector_size": 127,
-      "coverage_pct": 8.66,
-      "turnover_yi": 384.16,
-      "turnover_share_pct": 10.06,
-      "baseline_hit_count": 9.0,
-      "hit_change": 2.0,
-      "today_pct": 1.21,
-      "recent_pct": 1.66,
-      "amplitude": 6.02,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "002463.SZ",
-          "name": "沪电股份",
-          "in_top": true,
-          "pct_chg": 3.9,
-          "recent_pct": 3.92,
-          "amount_yi": 61.4
-        },
-        {
-          "ts_code": "600183.SH",
-          "name": "生益科技",
-          "in_top": true,
-          "pct_chg": 3.25,
-          "recent_pct": 1.88,
-          "amount_yi": 47.16
-        },
-        {
-          "ts_code": "600839.SH",
-          "name": "四川长虹",
-          "in_top": true,
-          "pct_chg": 2.74,
-          "recent_pct": -22.97,
-          "amount_yi": 31.25
-        },
-        {
-          "ts_code": "603236.SH",
-          "name": "移远通信",
-          "in_top": true,
-          "pct_chg": 0.64,
-          "recent_pct": 7.47,
-          "amount_yi": 30.28
-        }
-      ]
-    },
-    {
-      "rank": 19,
-      "index_code": "885785.TI",
-      "name": "小米概念",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 18,
-      "hit_stocks": [
-        "东山精密",
-        "瑞芯微",
-        "兆易创新",
-        "长鑫科技",
-        "九安医疗",
-        "胜宏科技",
-        "三花智控",
-        "慧博云通",
-        "四川长虹",
-        "移远通信",
-        "三环集团",
-        "二六三",
-        "拓普集团",
-        "兆威机电",
-        "万向钱潮",
-        "长盈精密",
-        "豪威集团",
-        "科翔股份"
-      ],
-      "sector_size": 377,
-      "coverage_pct": 4.77,
-      "turnover_yi": 738.04,
-      "turnover_share_pct": 19.33,
-      "baseline_hit_count": 18.25,
-      "hit_change": -0.25,
-      "today_pct": 0.89,
-      "recent_pct": 1.98,
-      "amplitude": 5.77,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
-          "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "688825.SH",
-          "name": "长鑫科技",
-          "in_top": true,
-          "pct_chg": 0.72,
-          "recent_pct": -2.95,
-          "amount_yi": 53.77
-        },
-        {
-          "ts_code": "002432.SZ",
-          "name": "九安医疗",
-          "in_top": true,
-          "pct_chg": 6.31,
-          "recent_pct": 20.98,
-          "amount_yi": 43.37
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "index_code": "886044.TI",
-      "name": "液冷服务器",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 14,
-      "hit_stocks": [
-        "中际旭创",
-        "立讯精密",
-        "工业富联",
-        "光迅科技",
-        "亨通光电",
-        "三花智控",
-        "剑桥科技",
-        "华丰科技",
-        "网宿科技",
-        "拓普集团",
-        "神州数码",
-        "长盈精密",
-        "冰山冷热",
-        "中国长城"
-      ],
-      "sector_size": 244,
-      "coverage_pct": 5.74,
-      "turnover_yi": 635.39,
-      "turnover_share_pct": 16.64,
-      "baseline_hit_count": 12.75,
-      "hit_change": 1.25,
-      "today_pct": 0.83,
-      "recent_pct": 1.13,
-      "amplitude": 5.31,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
         {
           "ts_code": "300308.SZ",
           "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         },
         {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
+          "ts_code": "300308.SZ",
+          "name": "中际旭创",
           "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        },
-        {
-          "ts_code": "002281.SZ",
-          "name": "光迅科技",
-          "in_top": true,
-          "pct_chg": 1.05,
-          "recent_pct": -0.19,
-          "amount_yi": 51.17
-        },
-        {
-          "ts_code": "600487.SH",
-          "name": "亨通光电",
-          "in_top": true,
-          "pct_chg": 0.67,
-          "recent_pct": 0.03,
-          "amount_yi": 35.82
+          "pct_chg": -1.42,
+          "recent_pct": 6.44,
+          "amount_yi": 100.79
         }
       ]
     },
     {
-      "rank": 21,
-      "index_code": "885897.TI",
-      "name": "中芯国际概念",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 9,
-      "hit_stocks": [
-        "北方华创",
-        "中芯国际",
-        "澜起科技",
-        "中微公司",
-        "江丰电子",
-        "中科飞测",
-        "长电科技",
-        "豪威集团",
-        "华海清科"
-      ],
-      "sector_size": 91,
-      "coverage_pct": 9.89,
-      "turnover_yi": 292.03,
-      "turnover_share_pct": 7.65,
-      "baseline_hit_count": 11.0,
-      "hit_change": -2.0,
-      "today_pct": -0.29,
-      "recent_pct": -1.55,
-      "amplitude": 5.94,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002371.SZ",
-          "name": "北方华创",
-          "in_top": true,
-          "pct_chg": -1.45,
-          "recent_pct": -1.09,
-          "amount_yi": 45.52
-        },
-        {
-          "ts_code": "688981.SH",
-          "name": "中芯国际",
-          "in_top": true,
-          "pct_chg": -0.39,
-          "recent_pct": -6.1,
-          "amount_yi": 40.63
-        },
-        {
-          "ts_code": "688008.SH",
-          "name": "澜起科技",
-          "in_top": true,
-          "pct_chg": 2.39,
-          "recent_pct": 1.73,
-          "amount_yi": 40.19
-        },
-        {
-          "ts_code": "688012.SH",
-          "name": "中微公司",
-          "in_top": true,
-          "pct_chg": -0.87,
-          "recent_pct": -2.55,
-          "amount_yi": 39.42
-        },
-        {
-          "ts_code": "300666.SZ",
-          "name": "江丰电子",
-          "in_top": true,
-          "pct_chg": -3.08,
-          "recent_pct": -6.4,
-          "amount_yi": 29.3
-        }
-      ]
-    },
-    {
-      "rank": 22,
-      "index_code": "885907.TI",
-      "name": "科创次新股",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 5,
-      "hit_stocks": [
-        "长鑫科技",
-        "摩尔线程-U",
-        "宇树科技-W",
-        "盛合晶微",
-        "联讯仪器"
-      ],
-      "sector_size": 28,
-      "coverage_pct": 17.86,
-      "turnover_yi": 158.47,
-      "turnover_share_pct": 4.15,
-      "baseline_hit_count": 4.0,
-      "hit_change": 1.0,
-      "today_pct": 0.17,
-      "recent_pct": -1.01,
-      "amplitude": 5.34,
-      "quote_available": true,
-      "related_sectors": [
-        "注册制次新股",
-        "新股与次新股"
-      ],
-      "representatives": [
-        {
-          "ts_code": "688825.SH",
-          "name": "长鑫科技",
-          "in_top": true,
-          "pct_chg": 0.72,
-          "recent_pct": -2.95,
-          "amount_yi": 53.77
-        },
-        {
-          "ts_code": "688795.SH",
-          "name": "摩尔线程-U",
-          "in_top": true,
-          "pct_chg": -1.77,
-          "recent_pct": -6.83,
-          "amount_yi": 29.34
-        },
-        {
-          "ts_code": "688836.SH",
-          "name": "宇树科技-W",
-          "in_top": true,
-          "pct_chg": -1.88,
-          "recent_pct": 2.91,
-          "amount_yi": 29.34
-        },
-        {
-          "ts_code": "688820.SH",
-          "name": "盛合晶微",
-          "in_top": true,
-          "pct_chg": -2.04,
-          "recent_pct": -14.68,
-          "amount_yi": 25.15
-        },
-        {
-          "ts_code": "688808.SH",
-          "name": "联讯仪器",
-          "in_top": true,
-          "pct_chg": -0.01,
-          "recent_pct": 7.11,
-          "amount_yi": 20.87
-        }
-      ]
-    },
-    {
-      "rank": 23,
-      "index_code": "885376.TI",
-      "name": "苹果概念",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 10,
-      "hit_stocks": [
-        "东山精密",
-        "立讯精密",
-        "工业富联",
-        "深南电路",
-        "四川长虹",
-        "长电科技",
-        "超声电子",
-        "福莱新材",
-        "长盈精密",
-        "华工科技"
-      ],
-      "sector_size": 136,
-      "coverage_pct": 7.35,
-      "turnover_yi": 455.73,
-      "turnover_share_pct": 11.93,
-      "baseline_hit_count": 9.25,
-      "hit_change": 0.75,
-      "today_pct": 1.3,
-      "recent_pct": 2.62,
-      "amplitude": 7.48,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        },
-        {
-          "ts_code": "002916.SZ",
-          "name": "深南电路",
-          "in_top": true,
-          "pct_chg": 2.02,
-          "recent_pct": -3.42,
-          "amount_yi": 37.18
-        },
-        {
-          "ts_code": "600839.SH",
-          "name": "四川长虹",
-          "in_top": true,
-          "pct_chg": 2.74,
-          "recent_pct": -22.97,
-          "amount_yi": 31.25
-        }
-      ]
-    },
-    {
-      "rank": 24,
-      "index_code": "885312.TI",
-      "name": "物联网",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 20,
-      "hit_stocks": [
-        "瑞芯微",
-        "兆易创新",
-        "工业富联",
-        "胜宏科技",
-        "中芯国际",
-        "拓维信息",
-        "慧博云通",
-        "电科网安",
-        "四川长虹",
-        "剑桥科技",
-        "移远通信",
-        "二六三",
-        "浙大网新",
-        "长电科技",
-        "神州数码",
-        "神州信息",
-        "广和通",
-        "荣联科技",
-        "华工科技",
-        "上海贝岭"
-      ],
-      "sector_size": 475,
-      "coverage_pct": 4.21,
-      "turnover_yi": 693.08,
-      "turnover_share_pct": 18.15,
-      "baseline_hit_count": 21.5,
-      "hit_change": -1.5,
-      "today_pct": 0.88,
-      "recent_pct": -0.0,
-      "amplitude": 3.58,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
-          "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        },
-        {
-          "ts_code": "300476.SZ",
-          "name": "胜宏科技",
-          "in_top": true,
-          "pct_chg": 1.68,
-          "recent_pct": 0.88,
-          "amount_yi": 41.03
-        },
-        {
-          "ts_code": "688981.SH",
-          "name": "中芯国际",
-          "in_top": true,
-          "pct_chg": -0.39,
-          "recent_pct": -6.1,
-          "amount_yi": 40.63
-        }
-      ]
-    },
-    {
-      "rank": 25,
-      "index_code": "885757.TI",
-      "name": "区块链",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 15,
-      "hit_stocks": [
-        "常山北明",
-        "华胜天成",
-        "中微公司",
-        "电科网安",
-        "四川长虹",
-        "移远通信",
-        "二六三",
-        "浙大网新",
-        "绿盟科技",
-        "神州数码",
-        "神州信息",
-        "东方财富",
-        "广和通",
-        "荣联科技",
-        "中国长城"
-      ],
-      "sector_size": 261,
-      "coverage_pct": 5.75,
-      "turnover_yi": 493.72,
-      "turnover_share_pct": 12.93,
-      "baseline_hit_count": 13.0,
-      "hit_change": 2.0,
-      "today_pct": 0.88,
-      "recent_pct": -2.06,
-      "amplitude": 5.45,
-      "quote_available": true,
-      "related_sectors": [
-        "信创",
-        "网络安全",
-        "人工智能",
-        "华为鲲鹏",
-        "云计算",
-        "DeepSeek概念",
-        "数据安全",
-        "IT服务",
-        "IT服务Ⅲ",
-        "软件和信息技术服务业指数",
-        "华为昇腾",
-        "智慧城市",
-        "信息传输软件和信息技术服务业指数",
-        "软件与服务(A股)",
-        "智慧政务",
-        "AI智能体",
-        "软件和信息技术服务业指数",
-        "AI应用",
-        "信息技术服务(A股)",
-        "信息传输、软件和信息技术服务业指数",
-        "信息科技咨询与其它服务(A股)",
-        "数据要素",
-        "车联网(车路协同)",
-        "互联网金融",
-        "数字经济",
-        "鸿蒙概念"
-      ],
-      "representatives": [
-        {
-          "ts_code": "000158.SZ",
-          "name": "常山北明",
-          "in_top": true,
-          "pct_chg": -9.76,
-          "recent_pct": -27.56,
-          "amount_yi": 76.98
-        },
-        {
-          "ts_code": "600410.SH",
-          "name": "华胜天成",
-          "in_top": true,
-          "pct_chg": -4.02,
-          "recent_pct": -23.72,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "688012.SH",
-          "name": "中微公司",
-          "in_top": true,
-          "pct_chg": -0.87,
-          "recent_pct": -2.55,
-          "amount_yi": 39.42
-        },
-        {
-          "ts_code": "002268.SZ",
-          "name": "电科网安",
-          "in_top": true,
-          "pct_chg": 10.02,
-          "recent_pct": 11.2,
-          "amount_yi": 31.72
-        },
-        {
-          "ts_code": "600839.SH",
-          "name": "四川长虹",
-          "in_top": true,
-          "pct_chg": 2.74,
-          "recent_pct": -22.97,
-          "amount_yi": 31.25
-        }
-      ]
-    },
-    {
-      "rank": 26,
-      "index_code": "885730.TI",
-      "name": "量子科技",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 10,
-      "hit_stocks": [
-        "光迅科技",
-        "海光信息",
-        "亨通光电",
-        "光库科技",
-        "电科网安",
-        "长飞光纤",
-        "网宿科技",
-        "神州信息",
-        "华工科技",
-        "中国长城"
-      ],
-      "sector_size": 120,
-      "coverage_pct": 8.33,
-      "turnover_yi": 309.35,
-      "turnover_share_pct": 8.1,
-      "baseline_hit_count": 7.75,
-      "hit_change": 2.25,
-      "today_pct": 2.14,
-      "recent_pct": -1.88,
-      "amplitude": 6.68,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002281.SZ",
-          "name": "光迅科技",
-          "in_top": true,
-          "pct_chg": 1.05,
-          "recent_pct": -0.19,
-          "amount_yi": 51.17
-        },
-        {
-          "ts_code": "688041.SH",
-          "name": "海光信息",
-          "in_top": true,
-          "pct_chg": 0.92,
-          "recent_pct": -7.78,
-          "amount_yi": 36.85
-        },
-        {
-          "ts_code": "600487.SH",
-          "name": "亨通光电",
-          "in_top": true,
-          "pct_chg": 0.67,
-          "recent_pct": 0.03,
-          "amount_yi": 35.82
-        },
-        {
-          "ts_code": "300620.SZ",
-          "name": "光库科技",
-          "in_top": true,
-          "pct_chg": 9.55,
-          "recent_pct": 13.89,
-          "amount_yi": 33.28
-        },
-        {
-          "ts_code": "002268.SZ",
-          "name": "电科网安",
-          "in_top": true,
-          "pct_chg": 10.02,
-          "recent_pct": 11.2,
-          "amount_yi": 31.72
-        }
-      ]
-    },
-    {
-      "rank": 27,
+      "rank": 33,
       "index_code": "885890.TI",
       "name": "抖音概念(字节概念)",
       "sector_type": "N",
       "type_label": "概念",
       "hit_count": 12,
       "hit_stocks": [
-        "常山北明",
-        "华胜天成",
         "长鑫科技",
-        "光迅科技",
-        "香农芯创",
+        "常山北明",
         "海光信息",
+        "蓝色光标",
+        "华胜天成",
+        "光迅科技",
         "慧博云通",
-        "浙大网新",
-        "长飞光纤",
-        "长芯博创",
-        "神州数码",
-        "蓝色光标"
+        "中兴通讯",
+        "利欧股份",
+        "易点天下",
+        "芒果超媒",
+        "紫光股份"
       ],
       "sector_size": 220,
       "coverage_pct": 5.45,
-      "turnover_yi": 477.28,
-      "turnover_share_pct": 12.5,
-      "baseline_hit_count": 11.75,
-      "hit_change": 0.25,
-      "today_pct": 0.29,
-      "recent_pct": -1.45,
-      "amplitude": 5.49,
+      "turnover_yi": 402.17,
+      "turnover_share_pct": 12.66,
+      "baseline_hit_count": 12.75,
+      "hit_change": -0.75,
+      "today_pct": 3.81,
+      "recent_pct": 0.96,
+      "amplitude": 4.75,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "index_code": "885800.TI",
+      "name": "消费电子概念",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 18,
+      "hit_stocks": [
+        "长鑫科技",
+        "电科网安",
+        "东山精密",
+        "瑞芯微",
+        "中国长城",
+        "华虹宏力",
+        "中芯国际",
+        "蓝思科技",
+        "立讯精密",
+        "国光电器",
+        "科大讯飞",
+        "东信和平",
+        "福莱新材",
+        "歌尔股份",
+        "澜起科技",
+        "四川长虹",
+        "中兴通讯",
+        "协创数据"
+      ],
+      "sector_size": 522,
+      "coverage_pct": 3.45,
+      "turnover_yi": 665.22,
+      "turnover_share_pct": 20.94,
+      "baseline_hit_count": 20.75,
+      "hit_change": -2.75,
+      "today_pct": 2.16,
+      "recent_pct": 3.1,
+      "amplitude": 6.32,
+      "quote_available": true,
+      "related_sectors": [],
+      "representatives": [
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        },
+        {
+          "ts_code": "688825.SH",
+          "name": "长鑫科技",
+          "in_top": true,
+          "pct_chg": -2.13,
+          "recent_pct": 0.5,
+          "amount_yi": 78.6
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "index_code": "885934.TI",
+      "name": "元宇宙",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 11,
+      "hit_stocks": [
+        "二六三",
+        "蓝色光标",
+        "华胜天成",
+        "蓝思科技",
+        "国光电器",
+        "昆仑万维",
+        "网宿科技",
+        "科大讯飞",
+        "歌尔股份",
+        "中兴通讯",
+        "芒果超媒"
+      ],
+      "sector_size": 181,
+      "coverage_pct": 6.08,
+      "turnover_yi": 336.48,
+      "turnover_share_pct": 10.59,
+      "baseline_hit_count": 4.5,
+      "hit_change": 6.5,
+      "today_pct": 4.02,
+      "recent_pct": 1.33,
+      "amplitude": 5.07,
+      "quote_available": true,
+      "related_sectors": [
+        "在线教育"
+      ],
+      "representatives": [
+        {
+          "ts_code": "002467.SZ",
+          "name": "二六三",
+          "in_top": true,
+          "pct_chg": 6.47,
+          "recent_pct": 42.14,
+          "amount_yi": 41.09
+        },
+        {
+          "ts_code": "002467.SZ",
+          "name": "二六三",
+          "in_top": true,
+          "pct_chg": 6.47,
+          "recent_pct": 42.14,
+          "amount_yi": 41.09
+        },
+        {
+          "ts_code": "002467.SZ",
+          "name": "二六三",
+          "in_top": true,
+          "pct_chg": 6.47,
+          "recent_pct": 42.14,
+          "amount_yi": 41.09
+        },
+        {
+          "ts_code": "002467.SZ",
+          "name": "二六三",
+          "in_top": true,
+          "pct_chg": 6.47,
+          "recent_pct": 42.14,
+          "amount_yi": 41.09
+        },
+        {
+          "ts_code": "002467.SZ",
+          "name": "二六三",
+          "in_top": true,
+          "pct_chg": 6.47,
+          "recent_pct": 42.14,
+          "amount_yi": 41.09
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "index_code": "885950.TI",
+      "name": "虚拟数字人",
+      "sector_type": "N",
+      "type_label": "概念",
+      "hit_count": 11,
+      "hit_stocks": [
+        "常山北明",
+        "二六三",
+        "蓝色光标",
+        "拓维信息",
+        "昆仑万维",
+        "网宿科技",
+        "科大讯飞",
+        "利欧股份",
+        "易点天下",
+        "神州信息",
+        "芒果超媒"
+      ],
+      "sector_size": 179,
+      "coverage_pct": 6.15,
+      "turnover_yi": 326.26,
+      "turnover_share_pct": 10.27,
+      "baseline_hit_count": 7.5,
+      "hit_change": 3.5,
+      "today_pct": 4.49,
+      "recent_pct": 0.6,
+      "amplitude": 5.31,
       "quote_available": true,
       "related_sectors": [],
       "representatives": [
@@ -2239,68 +2922,70 @@
           "ts_code": "000158.SZ",
           "name": "常山北明",
           "in_top": true,
-          "pct_chg": -9.76,
-          "recent_pct": -27.56,
-          "amount_yi": 76.98
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
         },
         {
-          "ts_code": "600410.SH",
-          "name": "华胜天成",
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
           "in_top": true,
-          "pct_chg": -4.02,
-          "recent_pct": -23.72,
-          "amount_yi": 61.24
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
         },
         {
-          "ts_code": "688825.SH",
-          "name": "长鑫科技",
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
           "in_top": true,
-          "pct_chg": 0.72,
-          "recent_pct": -2.95,
-          "amount_yi": 53.77
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
         },
         {
-          "ts_code": "002281.SZ",
-          "name": "光迅科技",
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
           "in_top": true,
-          "pct_chg": 1.05,
-          "recent_pct": -0.19,
-          "amount_yi": 51.17
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
         },
         {
-          "ts_code": "300475.SZ",
-          "name": "香农芯创",
+          "ts_code": "000158.SZ",
+          "name": "常山北明",
           "in_top": true,
-          "pct_chg": 2.73,
-          "recent_pct": -9.7,
-          "amount_yi": 39.39
+          "pct_chg": 1.02,
+          "recent_pct": -25.38,
+          "amount_yi": 47.39
         }
       ]
     },
     {
-      "rank": 28,
-      "index_code": "885843.TI",
-      "name": "华为海思概念股",
+      "rank": 37,
+      "index_code": "885897.TI",
+      "name": "中芯国际概念",
       "sector_type": "N",
       "type_label": "概念",
-      "hit_count": 6,
+      "hit_count": 8,
       "hit_stocks": [
         "北方华创",
-        "拓维信息",
-        "慧博云通",
-        "四川长虹",
-        "移远通信",
-        "神州数码"
+        "中芯国际",
+        "中微公司",
+        "中科飞测",
+        "澜起科技",
+        "长电科技",
+        "江丰电子",
+        "华海清科"
       ],
-      "sector_size": 52,
-      "coverage_pct": 11.54,
-      "turnover_yi": 203.78,
-      "turnover_share_pct": 5.34,
-      "baseline_hit_count": 8.0,
-      "hit_change": -2.0,
-      "today_pct": 0.6,
-      "recent_pct": -2.2,
-      "amplitude": 4.92,
+      "sector_size": 91,
+      "coverage_pct": 8.79,
+      "turnover_yi": 217.72,
+      "turnover_share_pct": 6.85,
+      "baseline_hit_count": 10.75,
+      "hit_change": -2.75,
+      "today_pct": 1.08,
+      "recent_pct": 1.67,
+      "amplitude": 5.84,
       "quote_available": true,
       "related_sectors": [],
       "representatives": [
@@ -2308,121 +2993,114 @@
           "ts_code": "002371.SZ",
           "name": "北方华创",
           "in_top": true,
-          "pct_chg": -1.45,
-          "recent_pct": -1.09,
-          "amount_yi": 45.52
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
         },
         {
-          "ts_code": "002261.SZ",
-          "name": "拓维信息",
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
           "in_top": true,
-          "pct_chg": -2.9,
-          "recent_pct": -18.49,
-          "amount_yi": 39.36
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
         },
         {
-          "ts_code": "301316.SZ",
-          "name": "慧博云通",
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
           "in_top": true,
-          "pct_chg": -1.78,
-          "recent_pct": -9.98,
-          "amount_yi": 31.82
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
         },
         {
-          "ts_code": "600839.SH",
-          "name": "四川长虹",
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
           "in_top": true,
-          "pct_chg": 2.74,
-          "recent_pct": -22.97,
-          "amount_yi": 31.25
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
         },
         {
-          "ts_code": "603236.SH",
-          "name": "移远通信",
+          "ts_code": "002371.SZ",
+          "name": "北方华创",
           "in_top": true,
-          "pct_chg": 0.64,
-          "recent_pct": 7.47,
-          "amount_yi": 30.28
+          "pct_chg": -0.63,
+          "recent_pct": 6.97,
+          "amount_yi": 39.93
         }
       ]
     },
     {
-      "rank": 29,
-      "index_code": "885797.TI",
-      "name": "百度概念",
+      "rank": 38,
+      "index_code": "886070.TI",
+      "name": "AI手机",
       "sector_type": "N",
       "type_label": "概念",
-      "hit_count": 12,
+      "hit_count": 5,
       "hit_stocks": [
-        "常山北明",
-        "瑞芯微",
-        "华胜天成",
-        "光迅科技",
-        "海光信息",
-        "慧博云通",
-        "四川长虹",
-        "中恒电气",
-        "荣联科技",
-        "华工科技",
-        "蓝色光标",
-        "中国长城"
+        "东山精密",
+        "蓝思科技",
+        "科大讯飞",
+        "胜宏科技",
+        "中兴通讯"
       ],
-      "sector_size": 229,
-      "coverage_pct": 5.24,
-      "turnover_yi": 478.55,
-      "turnover_share_pct": 12.53,
-      "baseline_hit_count": 11.75,
-      "hit_change": 0.25,
-      "today_pct": 0.38,
-      "recent_pct": -1.4,
-      "amplitude": 5.09,
+      "sector_size": 42,
+      "coverage_pct": 11.9,
+      "turnover_yi": 166.85,
+      "turnover_share_pct": 5.25,
+      "baseline_hit_count": 3.0,
+      "hit_change": 2.0,
+      "today_pct": 2.26,
+      "recent_pct": 2.89,
+      "amplitude": 6.2,
       "quote_available": true,
       "related_sectors": [],
       "representatives": [
         {
-          "ts_code": "000158.SZ",
-          "name": "常山北明",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": -9.76,
-          "recent_pct": -27.56,
-          "amount_yi": 76.98
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
         {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
         {
-          "ts_code": "600410.SH",
-          "name": "华胜天成",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": -4.02,
-          "recent_pct": -23.72,
-          "amount_yi": 61.24
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
         {
-          "ts_code": "002281.SZ",
-          "name": "光迅科技",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": 1.05,
-          "recent_pct": -0.19,
-          "amount_yi": 51.17
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         },
         {
-          "ts_code": "688041.SH",
-          "name": "海光信息",
+          "ts_code": "002384.SZ",
+          "name": "东山精密",
           "in_top": true,
-          "pct_chg": 0.92,
-          "recent_pct": -7.78,
-          "amount_yi": 36.85
+          "pct_chg": -0.27,
+          "recent_pct": 6.63,
+          "amount_yi": 60.83
         }
       ]
     },
     {
-      "rank": 30,
+      "rank": 39,
       "index_code": "886048.TI",
       "name": "英伟达概念",
       "sector_type": "N",
@@ -2431,21 +3109,21 @@
       "hit_stocks": [
         "天孚通信",
         "工业富联",
+        "深信服",
         "胜宏科技",
-        "移远通信",
         "拓普集团",
-        "神州数码",
-        "豪威集团"
+        "协创数据",
+        "紫光股份"
       ],
       "sector_size": 81,
       "coverage_pct": 8.64,
-      "turnover_yi": 291.74,
-      "turnover_share_pct": 7.64,
-      "baseline_hit_count": 7.25,
-      "hit_change": -0.25,
-      "today_pct": 0.64,
-      "recent_pct": 0.73,
-      "amplitude": 6.22,
+      "turnover_yi": 207.05,
+      "turnover_share_pct": 6.52,
+      "baseline_hit_count": 7.5,
+      "hit_change": -0.5,
+      "today_pct": 3.03,
+      "recent_pct": 2.2,
+      "amplitude": 5.5,
       "quote_available": true,
       "related_sectors": [],
       "representatives": [
@@ -2453,784 +3131,117 @@
           "ts_code": "300394.SZ",
           "name": "天孚通信",
           "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        },
-        {
-          "ts_code": "300476.SZ",
-          "name": "胜宏科技",
-          "in_top": true,
-          "pct_chg": 1.68,
-          "recent_pct": 0.88,
-          "amount_yi": 41.03
-        },
-        {
-          "ts_code": "603236.SH",
-          "name": "移远通信",
-          "in_top": true,
-          "pct_chg": 0.64,
-          "recent_pct": 7.47,
-          "amount_yi": 30.28
-        },
-        {
-          "ts_code": "601689.SH",
-          "name": "拓普集团",
-          "in_top": true,
-          "pct_chg": -2.97,
-          "recent_pct": 9.79,
-          "amount_yi": 25.76
-        }
-      ]
-    },
-    {
-      "rank": 31,
-      "index_code": "885783.TI",
-      "name": "工业互联网",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 17,
-      "hit_stocks": [
-        "常山北明",
-        "华胜天成",
-        "工业富联",
-        "中微公司",
-        "拓维信息",
-        "电科网安",
-        "四川长虹",
-        "剑桥科技",
-        "移远通信",
-        "长飞光纤",
-        "中恒电气",
-        "绿盟科技",
-        "万向钱潮",
-        "广和通",
-        "荣联科技",
-        "华工科技",
-        "科翔股份"
-      ],
-      "sector_size": 446,
-      "coverage_pct": 3.81,
-      "turnover_yi": 588.54,
-      "turnover_share_pct": 15.41,
-      "baseline_hit_count": 15.0,
-      "hit_change": 2.0,
-      "today_pct": 0.67,
-      "recent_pct": 0.9,
-      "amplitude": 3.82,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "000158.SZ",
-          "name": "常山北明",
-          "in_top": true,
-          "pct_chg": -9.76,
-          "recent_pct": -27.56,
-          "amount_yi": 76.98
-        },
-        {
-          "ts_code": "600410.SH",
-          "name": "华胜天成",
-          "in_top": true,
-          "pct_chg": -4.02,
-          "recent_pct": -23.72,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        },
-        {
-          "ts_code": "688012.SH",
-          "name": "中微公司",
-          "in_top": true,
-          "pct_chg": -0.87,
-          "recent_pct": -2.55,
-          "amount_yi": 39.42
-        },
-        {
-          "ts_code": "002261.SZ",
-          "name": "拓维信息",
-          "in_top": true,
-          "pct_chg": -2.9,
-          "recent_pct": -18.49,
-          "amount_yi": 39.36
-        }
-      ]
-    },
-    {
-      "rank": 32,
-      "index_code": "885966.TI",
-      "name": "跨境支付(CIPS)",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 7,
-      "hit_stocks": [
-        "工商银行",
-        "招商银行",
-        "电科网安",
-        "四川长虹",
-        "农业银行",
-        "神州信息",
-        "建设银行"
-      ],
-      "sector_size": 73,
-      "coverage_pct": 9.59,
-      "turnover_yi": 206.37,
-      "turnover_share_pct": 5.4,
-      "baseline_hit_count": 8.0,
-      "hit_change": -1.0,
-      "today_pct": 1.39,
-      "recent_pct": -2.63,
-      "amplitude": 6.52,
-      "quote_available": true,
-      "related_sectors": [
-        "金融业指数",
-        "金融业指数",
-        "金融(A股)"
-      ],
-      "representatives": [
-        {
-          "ts_code": "601398.SH",
-          "name": "工商银行",
-          "in_top": true,
-          "pct_chg": -0.91,
-          "recent_pct": -2.58,
-          "amount_yi": 35.78
-        },
-        {
-          "ts_code": "600036.SH",
-          "name": "招商银行",
-          "in_top": true,
-          "pct_chg": 0.31,
-          "recent_pct": -0.54,
-          "amount_yi": 31.81
-        },
-        {
-          "ts_code": "002268.SZ",
-          "name": "电科网安",
-          "in_top": true,
-          "pct_chg": 10.02,
-          "recent_pct": 11.2,
-          "amount_yi": 31.72
-        },
-        {
-          "ts_code": "600839.SH",
-          "name": "四川长虹",
-          "in_top": true,
-          "pct_chg": 2.74,
-          "recent_pct": -22.97,
-          "amount_yi": 31.25
-        },
-        {
-          "ts_code": "601288.SH",
-          "name": "农业银行",
-          "in_top": true,
-          "pct_chg": -0.27,
-          "recent_pct": -1.88,
-          "amount_yi": 26.5
-        }
-      ]
-    },
-    {
-      "rank": 33,
-      "index_code": "885431.TI",
-      "name": "新能源汽车",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 25,
-      "hit_stocks": [
-        "东山精密",
-        "立讯精密",
-        "工业富联",
-        "宁德时代",
-        "五洲新春",
-        "生益科技",
-        "胜宏科技",
-        "深南电路",
-        "亨通光电",
-        "三花智控",
-        "双环传动",
-        "华丰科技",
-        "长飞光纤",
-        "中恒电气",
-        "拓普集团",
-        "兆威机电",
-        "光洋股份",
-        "万向钱潮",
-        "浙江荣泰",
-        "广和通",
-        "南亚新材",
-        "长盈精密",
-        "华工科技",
-        "德福科技",
-        "科翔股份"
-      ],
-      "sector_size": 1069,
-      "coverage_pct": 2.34,
-      "turnover_yi": 927.59,
-      "turnover_share_pct": 24.29,
-      "baseline_hit_count": 21.25,
-      "hit_change": 3.75,
-      "today_pct": 0.58,
-      "recent_pct": 2.23,
-      "amplitude": 5.61,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "002384.SZ",
-          "name": "东山精密",
-          "in_top": true,
-          "pct_chg": 6.12,
-          "recent_pct": 9.96,
-          "amount_yi": 137.71
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        },
-        {
-          "ts_code": "300750.SZ",
-          "name": "宁德时代",
-          "in_top": true,
-          "pct_chg": 0.28,
-          "recent_pct": 2.28,
-          "amount_yi": 56.04
-        },
-        {
-          "ts_code": "603667.SH",
-          "name": "五洲新春",
-          "in_top": true,
-          "pct_chg": -0.45,
-          "recent_pct": 22.24,
-          "amount_yi": 47.24
-        }
-      ]
-    },
-    {
-      "rank": 34,
-      "index_code": "885736.TI",
-      "name": "无人驾驶",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 14,
-      "hit_stocks": [
-        "中际旭创",
-        "天孚通信",
-        "立讯精密",
-        "沪电股份",
-        "亨通光电",
-        "光库科技",
-        "移远通信",
-        "长电科技",
-        "超声电子",
-        "拓普集团",
-        "神州数码",
-        "光洋股份",
-        "浙江荣泰",
-        "豪威集团"
-      ],
-      "sector_size": 408,
-      "coverage_pct": 3.43,
-      "turnover_yi": 680.08,
-      "turnover_share_pct": 17.81,
-      "baseline_hit_count": 13.5,
-      "hit_change": 0.5,
-      "today_pct": 0.63,
-      "recent_pct": 0.79,
-      "amplitude": 4.56,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "300308.SZ",
-          "name": "中际旭创",
-          "in_top": true,
-          "pct_chg": 2.92,
-          "recent_pct": 10.75,
-          "amount_yi": 186.79
+          "pct_chg": 1.03,
+          "recent_pct": 8.09,
+          "amount_yi": 55.0
         },
         {
           "ts_code": "300394.SZ",
           "name": "天孚通信",
           "in_top": true,
-          "pct_chg": 0.88,
-          "recent_pct": 11.3,
-          "amount_yi": 89.83
+          "pct_chg": 1.03,
+          "recent_pct": 8.09,
+          "amount_yi": 55.0
         },
         {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
+          "ts_code": "300394.SZ",
+          "name": "天孚通信",
           "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
+          "pct_chg": 1.03,
+          "recent_pct": 8.09,
+          "amount_yi": 55.0
         },
         {
-          "ts_code": "002463.SZ",
-          "name": "沪电股份",
+          "ts_code": "300394.SZ",
+          "name": "天孚通信",
           "in_top": true,
-          "pct_chg": 3.9,
-          "recent_pct": 3.92,
-          "amount_yi": 61.4
+          "pct_chg": 1.03,
+          "recent_pct": 8.09,
+          "amount_yi": 55.0
         },
         {
-          "ts_code": "600487.SH",
-          "name": "亨通光电",
+          "ts_code": "300394.SZ",
+          "name": "天孚通信",
           "in_top": true,
-          "pct_chg": 0.67,
-          "recent_pct": 0.03,
-          "amount_yi": 35.82
-        }
-      ]
-    },
-    {
-      "rank": 35,
-      "index_code": "885925.TI",
-      "name": "MCU芯片",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 7,
-      "hit_stocks": [
-        "瑞芯微",
-        "兆易创新",
-        "华虹宏力",
-        "移远通信",
-        "万向钱潮",
-        "豪威集团",
-        "上海贝岭"
-      ],
-      "sector_size": 96,
-      "coverage_pct": 7.29,
-      "turnover_yi": 274.31,
-      "turnover_share_pct": 7.18,
-      "baseline_hit_count": 7.0,
-      "hit_change": 0.0,
-      "today_pct": 1.08,
-      "recent_pct": 0.57,
-      "amplitude": 6.18,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
-          "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "688347.SH",
-          "name": "华虹宏力",
-          "in_top": true,
-          "pct_chg": -1.86,
-          "recent_pct": -15.5,
-          "amount_yi": 39.21
-        },
-        {
-          "ts_code": "603236.SH",
-          "name": "移远通信",
-          "in_top": true,
-          "pct_chg": 0.64,
-          "recent_pct": 7.47,
-          "amount_yi": 30.28
-        },
-        {
-          "ts_code": "000559.SZ",
-          "name": "万向钱潮",
-          "in_top": true,
-          "pct_chg": 2.6,
-          "recent_pct": 16.67,
-          "amount_yi": 22.94
-        }
-      ]
-    },
-    {
-      "rank": 36,
-      "index_code": "885844.TI",
-      "name": "国产操作系统",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 6,
-      "hit_stocks": [
-        "寒武纪",
-        "拓维信息",
-        "电科网安",
-        "浙大网新",
-        "绿盟科技",
-        "中国长城"
-      ],
-      "sector_size": 67,
-      "coverage_pct": 8.96,
-      "turnover_yi": 211.59,
-      "turnover_share_pct": 5.54,
-      "baseline_hit_count": 5.75,
-      "hit_change": 0.25,
-      "today_pct": 1.19,
-      "recent_pct": -2.07,
-      "amplitude": 6.47,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "688256.SH",
-          "name": "寒武纪",
-          "in_top": true,
-          "pct_chg": -0.26,
-          "recent_pct": -7.1,
-          "amount_yi": 67.6
-        },
-        {
-          "ts_code": "002261.SZ",
-          "name": "拓维信息",
-          "in_top": true,
-          "pct_chg": -2.9,
-          "recent_pct": -18.49,
-          "amount_yi": 39.36
-        },
-        {
-          "ts_code": "002268.SZ",
-          "name": "电科网安",
-          "in_top": true,
-          "pct_chg": 10.02,
-          "recent_pct": 11.2,
-          "amount_yi": 31.72
-        },
-        {
-          "ts_code": "600797.SH",
-          "name": "浙大网新",
-          "in_top": true,
-          "pct_chg": -10.04,
-          "recent_pct": 12.72,
-          "amount_yi": 26.69
-        },
-        {
-          "ts_code": "300369.SZ",
-          "name": "绿盟科技",
-          "in_top": true,
-          "pct_chg": 12.04,
-          "recent_pct": 10.64,
-          "amount_yi": 25.75
-        }
-      ]
-    },
-    {
-      "rank": 37,
-      "index_code": "885945.TI",
-      "name": "汽车芯片",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 8,
-      "hit_stocks": [
-        "瑞芯微",
-        "寒武纪",
-        "源杰科技",
-        "兆易创新",
-        "电科网安",
-        "长电科技",
-        "豪威集团",
-        "上海贝岭"
-      ],
-      "sector_size": 147,
-      "coverage_pct": 5.44,
-      "turnover_yi": 370.03,
-      "turnover_share_pct": 9.69,
-      "baseline_hit_count": 8.75,
-      "hit_change": -0.75,
-      "today_pct": 0.84,
-      "recent_pct": -0.16,
-      "amplitude": 5.9,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "688256.SH",
-          "name": "寒武纪",
-          "in_top": true,
-          "pct_chg": -0.26,
-          "recent_pct": -7.1,
-          "amount_yi": 67.6
-        },
-        {
-          "ts_code": "688498.SH",
-          "name": "源杰科技",
-          "in_top": true,
-          "pct_chg": -0.86,
-          "recent_pct": 6.75,
-          "amount_yi": 62.99
-        },
-        {
-          "ts_code": "603986.SH",
-          "name": "兆易创新",
-          "in_top": true,
-          "pct_chg": 1.78,
-          "recent_pct": -0.05,
-          "amount_yi": 61.24
-        },
-        {
-          "ts_code": "002268.SZ",
-          "name": "电科网安",
-          "in_top": true,
-          "pct_chg": 10.02,
-          "recent_pct": 11.2,
-          "amount_yi": 31.72
-        }
-      ]
-    },
-    {
-      "rank": 38,
-      "index_code": "886045.TI",
-      "name": "同花顺中特估100",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 7,
-      "hit_stocks": [
-        "紫金矿业",
-        "海光信息",
-        "工商银行",
-        "长江电力",
-        "招商银行",
-        "农业银行",
-        "建设银行"
-      ],
-      "sector_size": 100,
-      "coverage_pct": 7.0,
-      "turnover_yi": 234.43,
-      "turnover_share_pct": 6.14,
-      "baseline_hit_count": 10.25,
-      "hit_change": -3.25,
-      "today_pct": -0.33,
-      "recent_pct": -0.67,
-      "amplitude": 1.8,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "601899.SH",
-          "name": "紫金矿业",
-          "in_top": true,
-          "pct_chg": 2.43,
-          "recent_pct": 0.36,
-          "amount_yi": 43.79
-        },
-        {
-          "ts_code": "688041.SH",
-          "name": "海光信息",
-          "in_top": true,
-          "pct_chg": 0.92,
-          "recent_pct": -7.78,
-          "amount_yi": 36.85
-        },
-        {
-          "ts_code": "601398.SH",
-          "name": "工商银行",
-          "in_top": true,
-          "pct_chg": -0.91,
-          "recent_pct": -2.58,
-          "amount_yi": 35.78
-        },
-        {
-          "ts_code": "600900.SH",
-          "name": "长江电力",
-          "in_top": true,
-          "pct_chg": -0.98,
-          "recent_pct": 0.23,
-          "amount_yi": 35.73
-        },
-        {
-          "ts_code": "600036.SH",
-          "name": "招商银行",
-          "in_top": true,
-          "pct_chg": 0.31,
-          "recent_pct": -0.54,
-          "amount_yi": 31.81
-        }
-      ]
-    },
-    {
-      "rank": 39,
-      "index_code": "885709.TI",
-      "name": "虚拟现实",
-      "sector_type": "N",
-      "type_label": "概念",
-      "hit_count": 11,
-      "hit_stocks": [
-        "瑞芯微",
-        "立讯精密",
-        "工业富联",
-        "胜宏科技",
-        "慧博云通",
-        "四川长虹",
-        "二六三",
-        "超声电子",
-        "荣联科技",
-        "长盈精密",
-        "蓝色光标"
-      ],
-      "sector_size": 287,
-      "coverage_pct": 3.83,
-      "turnover_yi": 429.89,
-      "turnover_share_pct": 11.26,
-      "baseline_hit_count": 10.75,
-      "hit_change": 0.25,
-      "today_pct": 0.47,
-      "recent_pct": -0.25,
-      "amplitude": 4.37,
-      "quote_available": true,
-      "related_sectors": [],
-      "representatives": [
-        {
-          "ts_code": "603893.SH",
-          "name": "瑞芯微",
-          "in_top": true,
-          "pct_chg": 6.96,
-          "recent_pct": 10.33,
-          "amount_yi": 76.88
-        },
-        {
-          "ts_code": "002475.SZ",
-          "name": "立讯精密",
-          "in_top": true,
-          "pct_chg": 3.1,
-          "recent_pct": 7.07,
-          "amount_yi": 71.45
-        },
-        {
-          "ts_code": "601138.SH",
-          "name": "工业富联",
-          "in_top": true,
-          "pct_chg": 2.41,
-          "recent_pct": 3.06,
-          "amount_yi": 57.09
-        },
-        {
-          "ts_code": "300476.SZ",
-          "name": "胜宏科技",
-          "in_top": true,
-          "pct_chg": 1.68,
-          "recent_pct": 0.88,
-          "amount_yi": 41.03
-        },
-        {
-          "ts_code": "301316.SZ",
-          "name": "慧博云通",
-          "in_top": true,
-          "pct_chg": -1.78,
-          "recent_pct": -9.98,
-          "amount_yi": 31.82
+          "pct_chg": 1.03,
+          "recent_pct": 8.09,
+          "amount_yi": 55.0
         }
       ]
     },
     {
       "rank": 40,
-      "index_code": "886037.TI",
-      "name": "6G概念",
+      "index_code": "885662.TI",
+      "name": "车联网(车路协同)",
       "sector_type": "N",
       "type_label": "概念",
-      "hit_count": 7,
+      "hit_count": 13,
       "hit_stocks": [
-        "光迅科技",
-        "亨通光电",
-        "移远通信",
-        "超声电子",
-        "兴森科技",
-        "华正新材",
-        "华工科技"
+        "电科网安",
+        "常山北明",
+        "中国长城",
+        "拓维信息",
+        "荣联科技",
+        "科大讯飞",
+        "绿盟科技",
+        "东信和平",
+        "慧博云通",
+        "中兴通讯",
+        "协创数据",
+        "紫光股份",
+        "江淮汽车"
       ],
-      "sector_size": 103,
-      "coverage_pct": 6.8,
-      "turnover_yi": 211.78,
-      "turnover_share_pct": 5.55,
-      "baseline_hit_count": 6.0,
-      "hit_change": 1.0,
-      "today_pct": 1.41,
-      "recent_pct": -0.15,
-      "amplitude": 5.85,
+      "sector_size": 292,
+      "coverage_pct": 4.45,
+      "turnover_yi": 394.03,
+      "turnover_share_pct": 12.4,
+      "baseline_hit_count": 9.5,
+      "hit_change": 3.5,
+      "today_pct": 3.75,
+      "recent_pct": 2.41,
+      "amplitude": 5.47,
       "quote_available": true,
       "related_sectors": [],
       "representatives": [
         {
-          "ts_code": "002281.SZ",
-          "name": "光迅科技",
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
           "in_top": true,
-          "pct_chg": 1.05,
-          "recent_pct": -0.19,
-          "amount_yi": 51.17
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
         },
         {
-          "ts_code": "600487.SH",
-          "name": "亨通光电",
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
           "in_top": true,
-          "pct_chg": 0.67,
-          "recent_pct": 0.03,
-          "amount_yi": 35.82
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
         },
         {
-          "ts_code": "603236.SH",
-          "name": "移远通信",
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
           "in_top": true,
-          "pct_chg": 0.64,
-          "recent_pct": 7.47,
-          "amount_yi": 30.28
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
         },
         {
-          "ts_code": "000823.SZ",
-          "name": "超声电子",
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
           "in_top": true,
-          "pct_chg": 0.34,
-          "recent_pct": 3.52,
-          "amount_yi": 25.79
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
         },
         {
-          "ts_code": "002436.SZ",
-          "name": "兴森科技",
+          "ts_code": "002268.SZ",
+          "name": "电科网安",
           "in_top": true,
-          "pct_chg": -0.89,
-          "recent_pct": -4.7,
-          "amount_yi": 24.14
+          "pct_chg": 7.54,
+          "recent_pct": 15.24,
+          "amount_yi": 65.89
         }
       ]
     }
