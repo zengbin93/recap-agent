@@ -1,73 +1,73 @@
 {
   "task": "daily",
   "title": "全球市场日报",
-  "generated_at": "2026-12-18T16:41:03+00:00",
+  "generated_at": "2026-12-22T17:59:06+00:00",
   "period": {
     "task": "daily",
-    "start_date": "20261218",
-    "end_date": "20261218"
+    "start_date": "20261222",
+    "end_date": "20261222"
   },
   "summary": {
     "trend": "偏弱",
-    "positive_rows": 1631,
-    "negative_rows": 3726,
-    "flat_rows": 221,
-    "stock_count": 5578,
+    "positive_rows": 1081,
+    "negative_rows": 4404,
+    "flat_rows": 90,
+    "stock_count": 5575,
     "breadth_basis": "a_share_daily",
-    "total_rows": 16616
+    "total_rows": 20903
   },
   "top_gainers": [
     {
       "dataset": "a_share_daily",
-      "label": "920097.BJ",
-      "pct_change": 22.24
+      "label": "301268.SZ",
+      "pct_change": 20.0
     },
     {
       "dataset": "a_share_daily",
-      "label": "300078.SZ",
-      "pct_change": 20.18
+      "label": "300068.SZ",
+      "pct_change": 19.84
     },
     {
       "dataset": "a_share_daily",
-      "label": "300086.SZ",
-      "pct_change": 20.09
+      "label": "301148.SZ",
+      "pct_change": 16.38
     },
     {
       "dataset": "a_share_daily",
-      "label": "300056.SZ",
-      "pct_change": 20.03
+      "label": "688215.SH",
+      "pct_change": 14.51
     },
     {
       "dataset": "a_share_daily",
-      "label": "300518.SZ",
-      "pct_change": 19.99
+      "label": "300320.SZ",
+      "pct_change": 14.03
     }
   ],
   "top_losers": [
     {
       "dataset": "a_share_daily",
       "label": "920575.BJ",
-      "pct_change": -23.9
+      "pct_change": -29.61
     },
     {
       "dataset": "a_share_daily",
-      "label": "300081.SZ",
-      "pct_change": -20.14
+      "label": "300608.SZ",
+      "pct_change": -13.63
     },
     {
       "dataset": "a_share_daily",
-      "label": "300427.SZ",
-      "pct_change": -20.08
+      "label": "688808.SH",
+      "pct_change": -13.15
     },
     {
       "dataset": "a_share_daily",
-      "label": "688130.SH",
-      "pct_change": -19.97
+      "label": "300949.SZ",
+      "pct_change": -12.46
     },
     {
       "dataset": "a_share_daily",
-      "label": "301287.SZ",
-      "pct_change": -16.68
+      "label": "300518.SZ",
+      "pct_change": -12.11
     }
   ],
   "datasets": {
@@ -76,7 +76,7 @@
       "label": "主要指数",
       "source": "tushare",
       "warning": null,
-      "raw_rows": 9458
+      "raw_rows": 9457
     },
     "hot_sectors": {
       "rows": 90,
@@ -86,25 +86,25 @@
       "raw_rows": 90
     },
     "a_share_daily": {
-      "rows": 5578,
+      "rows": 5575,
       "label": "A股日行情",
       "source": "cache",
       "warning": null,
-      "raw_rows": 5578
+      "raw_rows": 5575
     },
     "fund_basics": {
-      "rows": 3069,
+      "rows": 3072,
       "label": "fund_basics",
       "source": "tushare",
       "warning": null,
-      "raw_rows": 3069
+      "raw_rows": 3072
     },
     "fund_dailies": {
-      "rows": 2191,
+      "rows": 2204,
       "label": "fund_dailies",
       "source": "tushare",
       "warning": null,
-      "raw_rows": 2191
+      "raw_rows": 2204
     },
     "individual_moneyflow": {
       "rows": 5583,
@@ -113,26 +113,26 @@
       "warning": null,
       "raw_rows": 5583
     },
-    "members_881155.TI": {
-      "rows": 42,
-      "label": "members_881155.TI",
-      "source": null,
-      "warning": null,
-      "raw_rows": 42
-    },
     "members_881273.TI": {
-      "rows": 19,
+      "rows": 893,
       "label": "members_881273.TI",
       "source": null,
       "warning": null,
-      "raw_rows": 19
+      "raw_rows": 893
     },
-    "members_881148.TI": {
-      "rows": 36,
-      "label": "members_881148.TI",
+    "members_881170.TI": {
+      "rows": 1462,
+      "label": "members_881170.TI",
       "source": null,
       "warning": null,
-      "raw_rows": 36
+      "raw_rows": 1462
+    },
+    "members_881155.TI": {
+      "rows": 2016,
+      "label": "members_881155.TI",
+      "source": null,
+      "warning": null,
+      "raw_rows": 2016
     }
   }
 }
